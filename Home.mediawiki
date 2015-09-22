@@ -1,0 +1,3 @@
+Welcome to the woof-CE wiki!
+
+[[kernel-kit|Building Puppy kernels with woof-CE]]
