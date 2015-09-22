@@ -32,7 +32,7 @@ kernel-kit and the compatibility trick mentioned above allow the use of frequent
 
 kernel-kit is able to build Linux-libre, a deblobbed version of Linux. It's a 100% libre kernel, without binary blobs (firmware, obfuscated code, etc') present in Linux. Therefore, it provides better privacy and security at the expense of hardware support, since some drivers do not work without non-free firmware.
 
-Although Linux-libre provides deblobbed kernel sources, alongside the scripts used to produce them, kernel-kit uses the original Linux sources and deblobs them using those scripts after the usual patching and cleanup procedure, because sometimes, some patches (especially Aufs) cannot be applied on the deblobbed sources tree. They have to be applied before the deblobbing. Therefore, building deblobbed kernels with kernel-kit takes much more time but they're fully reproducible.
+Although Linux-libre provides deblobbed kernel sources, alongside the scripts used to produce them, kernel-kit uses the original Linux sources and deblobs them using those scripts after the usual patching and cleanup procedure, because sometimes, some patches (especially Aufs) cannot be applied on the deblobbed sources tree. They have to be applied before the deblobbing. Therefore, building deblobbed kernels with kernel-kit takes much more time but the output is fully reproducible.
 
 # More documentation
 
