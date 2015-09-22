@@ -27,3 +27,13 @@ In other words: you, as a developer, bump the minor version in build.conf, build
 Some kernel versions (called "longterm" versions) receive stability and security fixes for a longer period, compared to "normal" versions. Thus, they become much more stable over time.
 
 kernel-kit and the compatibility trick mentioned above allow the use of frequently-updated longterm kernels. In fact, this is encouraged.
+
+# Deblobbed kernels
+
+kernel-kit is able to build Linux-libre, a deblobbed version of Linux. It's a 100% libre kernel, without binary blobs (firmware, obfuscated code, etc') present in Linux. Therefore, it provides better privacy and security at the expense of hardware support, since some drivers do not work without non-free firmware.
+
+Although Linux-libre provides deblobbed kernel sources, alongside the scripts used to produce them, kernel-kit uses the original Linux sources and deblobs them using those scripts after the usual patching and cleanup procedure, because sometimes, some patches (especially Aufs) cannot be applied on the deblobbed sources tree. They have to be applied before the deblobbing. Therefore, building deblobbed kernels with kernel-kit takes much more time but they're fully reproducible.
+
+# More documentation
+
+See the comments in build.conf.
