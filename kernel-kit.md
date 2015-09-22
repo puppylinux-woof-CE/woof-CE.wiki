@@ -18,15 +18,17 @@ It's always safe to upgrade minor versions (i.e building kernel 3.14.**53** with
 
 # Compatibility
 
-kernel-kit patches the kernels built by it so they don't have a minor version: for example, a 3.14.53 kernel *thinks* it's 3.14). This way, third-party drivers (e.g Nvidia drivers) continue to work with future minor versions (3.14.54, 3.14.55, etc') and don't have to be rebuilt.
+kernel-kit patches the kernels built by it so they don't have a minor version: for example, a 3.14**.53** kernel *thinks* it's 3.14). This way, third-party drivers (e.g Nvidia drivers) continue to work with future minor versions (3.14.54, 3.14.55, etc') and don't have to be rebuilt.
+
+It's /safe/, because minor versions are guaranteed not to break compatibility. Also, users don't feel this change, as the kernel package version still shows its /actual/ version. 
 
 In other words: you, as a developer, bump the minor version in build.conf, build the new kernel and the users can upgrade safely, without any compatibility issues.
 
 # Longterm kernels
 
-Some kernel versions (called "longterm" versions) receive stability and security fixes for a longer period, compared to "normal" versions. Thus, they become much more stable over time.
+Some kernel versions (called "longterm" versions) receive stability and security fixes for a longer period, compared to "normal" versions. Thus, they become much more stable over time and distro developers can choose to stick with them instead of frequently updating the kernel.
 
-kernel-kit and the compatibility trick mentioned above allow the use of frequently-updated longterm kernels. In fact, this is encouraged.
+kernel-kit and the compatibility trick mentioned above allow the use of frequently-updated longterm kernels. In fact, **this is encouraged**, as it improves stability while saving time for everybody: both developers and users. 
 
 # Deblobbed kernels
 
