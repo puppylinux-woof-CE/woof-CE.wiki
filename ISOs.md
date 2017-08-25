@@ -7,4 +7,3 @@ Only isos of the currently supported compatible distros are accepted.
 ----
 
 * [Tahr Pup 64-bit](http://puppylinux.com), [alt. 2](http://puppylinux.org)
-* [Quirky Pup for Rasp-Pi 64-bit](http://barryk.org/news/?viewDetailed=00441)
