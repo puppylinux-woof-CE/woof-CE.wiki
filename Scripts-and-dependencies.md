@@ -7,6 +7,14 @@ are provided by the compat distro or a specific pet repo.
 * pet (common32/64): yes|pkg||exe,dev,doc,nls
 * compat (deb,txz) : yes|pkg|pkg[,pkg2,etc]|exe,dev,doc,nls
 
+# GUI Basic deps
+These apps are always required:
+- gtkdialog (pet)
+- yad (pet,deb)
+- Xdialog (pet)
+- gxmessage (pet,deb)
+
+# Scripts
 
 ## pcur
 - xcur2png
