@@ -7,18 +7,13 @@ These are unmodified default builds for testing purposes only.
 
 
 # x86_64
+## bionicpup64
 
+BUILD_FROM_WOOF='testing;9b756320d;2019-09-24 11:31:37'
+
+http://www.01micko.com/wdlkmpx/iso/bionicpup64-8.0-uefi.iso (350 MB)
+http://www.01micko.com/wdlkmpx/iso/bionicpup64-8.0-uefi.iso.md5.txt
 
 # armhf
-
-## - raspup 
-  see https://github.com/puppylinux-woof-CE/woof-CE/blob/testing/woof-distro/arm/raspbian/README.md
-
-  BUILD_FROM_WOOF='experimental;d1d252b0;2019-05-04 22:28:52 +0800'
-
-  http://www.01micko.com/wdlkmpx/raspup-7.1-d1d252b0.zip 271MB
-
-  http://www.01micko.com/wdlkmpx/raspup-7.1-d1d252b0.zip.md5.txt
-
 
 # aarch64
