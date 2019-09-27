@@ -19,10 +19,20 @@ These apps are always required:
 ## pcur
 - xcur2png
 
+## peasyglue (image joiner)
+- netpbm (txz, deb)
+- (netpbm apps: pnmcat, jpegtopnm, pngtopnm, tifftopnm, pdftoppm, pnmtojpeg, pnmtopng)
+
 ## peasyport
 - pnscan (pet, deb)
-- mpscan (pet) - peasyport 2.7 does not require this
 - arp-scan (deb)
+
+## peasyprint (graphic/photo printing)
+- netpbm (txz, deb)
+- (netpbm apps: jpegtopnm, pngtopnm, pdftoppm, pnmfile, ppmlabel, pnmtops
+- ghostscript (txz, deb)
+- gphotofs (deb)
+- image-changer (THE SOURCE FOR THIS APP IS MISSING)
 
 ## peasyscale
 - image-changer (the source for this app is missing)
