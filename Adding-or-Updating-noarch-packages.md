@@ -16,7 +16,7 @@ https://github.com/puppylinux-woof-CE/woof-CE/blob/testing/woof-distro/Packages-
 
 - Some noarch packages might be modified versions (peasyport), don't (always) assume you have the latest (woofce) version.
 
-- Some noarch packages are deprecated or not in use, if a noarch .pet package is not listed `Packages-puppy-noarch-official`, it's deprecated (it's probably buggy or has been replaced with something else).
+- Some noarch packages are deprecated or not in use, if a noarch .pet package is not listed in `Packages-puppy-noarch-official`, it's deprecated (it's probably buggy or has been replaced with something else).
 
 - It's a git repo, it might become too big (git history).
 
