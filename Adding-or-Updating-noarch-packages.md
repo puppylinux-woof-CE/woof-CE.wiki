@@ -2,11 +2,11 @@ There is a special repository that is hosted on GitHub
 
 https://github.com/puppylinux-woof-CE/woof-CE-noarch
 
-You don't even need to use the `git` command line app, just go to:
+You don't even need to use the `git` command line app, if you have write access just go to:
 
 https://github.com/puppylinux-woof-CE/woof-CE-noarch/tree/master/pet_packages-noarch
 
-And click on `Upload files`, this will result in a pull request or a direct 'commit'
+And click on `Upload files`
 
 You or somebody else must add or update the pkg db entry in:
 
