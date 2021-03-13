@@ -24,7 +24,7 @@ The release name suffix can be empty, but otherwise must start with "-" (i.e. -a
 
 ![](https://i.imgur.com/4VxZ09s.png)
 
-Bear in mind that unlike the continuous builds on every push or pull request to the testing branch, which use aggressive caching that reduces build times to several minutes, release builds like yours are slow. They download and build everything from scratch with an up-to-date kernel, to ensure the entire build flow works end-to-end.
+Bear in mind that unlike the continuous builds on every push or pull request to the testing branch, which use aggressive caching that reduces build times to several minutes, release builds like yours are slow. They download and build many things from scratch with an up-to-date kernel, to ensure the entire build flow works end-to-end.
 
 7. If the build has passed, go back to https://github.com/puppylinux-woof-CE/woof-CE (or your fork) and your shiny new Puppy should be available under Releases:
 
