@@ -12,7 +12,7 @@
 
 The release name suffix can be empty, but otherwise must start with "-" (i.e. -alpha, -alpha1, -beta2, -rc1). 
 
-4. Wait for the build to start, then click it:
+4. Wait for the build to start (refresh the page if needed), then click it:
 
 ![](https://i.imgur.com/RNUUALr.png)
 
