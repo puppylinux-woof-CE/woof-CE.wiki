@@ -6,9 +6,11 @@
 
 ![](https://i.imgur.com/RBb37jx.png)
 
-3. Click "Run workflow". Specify a version number, specify a release name suffix (can be empty, but must start with "-" if not) and click "Run workflow":
+3. Click "Run workflow". Specify a version number, specify a release name suffix and click "Run workflow":
 
 ![](https://i.imgur.com/D0yaV9U.png)
+
+The release name suffix can be empty, but otherwise must start with "-" (i.e. -alpha, -alpha1, -beta2, -rc1). 
 
 4. Wait for the build to start, then click it:
 
