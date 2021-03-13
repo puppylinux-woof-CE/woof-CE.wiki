@@ -1,4 +1,4 @@
-1. Go to the Actions tab of https://github.com/puppylinux-woof-CE/woof-CE:
+1. Go to the Actions tab of https://github.com/puppylinux-woof-CE/woof-CE (or a fork):
 
 ![](https://i.imgur.com/kVWWdlQ.png)
 
