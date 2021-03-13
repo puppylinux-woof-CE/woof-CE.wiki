@@ -29,3 +29,5 @@ Bear in mind that unlike the continuous builds on every push or pull request to 
 7. If the build has passed, go back to https://github.com/puppylinux-woof-CE/woof-CE (or your fork) and your shiny new Puppy should be available under Releases:
 
 ![](https://i.imgur.com/NWcZ95x.png)
+
+8. Get more healthy snacks, call your friends and throw a Puppy testing party.
