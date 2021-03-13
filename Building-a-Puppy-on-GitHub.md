@@ -23,3 +23,7 @@ The release name suffix can be empty, but otherwise must start with "-" (i.e. -a
 6. Get a healthy snack and monitor the logs:
 
 ![](https://i.imgur.com/4VxZ09s.png)
+
+7. If the build has passed, go back to https://github.com/puppylinux-woof-CE/woof-CE (or your fork) and your shiny new Puppy should be available under Releases:
+
+![](https://i.imgur.com/NWcZ95x.png)
