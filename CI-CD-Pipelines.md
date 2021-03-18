@@ -1,0 +1,31 @@
+## [slacko64](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/slacko64.yml)
+
+This builds the next major version of Slacko64 that is under active development.
+
+It is built for every PR or push that changes files under woof-code or woof-distro/x86_64/slackware64/15.0, and on every Thursday.
+
+Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
+
+## [slacko-7](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/slacko-7.yml)
+
+This is a 32-bit build of Slacko 7.0 with woof-CE updates, updates from Slackware and the most recent 4.19.x kernel.
+
+It is built for every PR or push that changes files under woof-distro/x86/slackware/14.2, and on every Thursday.
+
+Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
+
+## [slacko64-7](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/slacko64-7.yml)
+
+This is a 64-bit build of Slacko 7.0 with woof-CE updates, updates from Slackware and the most recent 4.19.x kernel.
+
+It is built for every PR or push that changes files under woof-distro/x86_64/slackware64/14.2, and on every Thursday.
+
+Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
+
+## [fossa64](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/fossa64.yml)
+
+This produces a 64-bit Puppy similar to [FossaPup64 9.5](http://blog.puppylinux.com/fossapup64-release) with woof-CE updates, updates from Ubuntu and the most recent 5.4.x kernel.
+
+It is built for every PR or push that changes files under woof-distro/x86_64/ubuntu/focal64, and on every Thursday.
+
+Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
