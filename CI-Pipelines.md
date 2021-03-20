@@ -1,3 +1,16 @@
+## Overview
+
+The woof-CE project on GitHub is configured to run automated Puppy builds, for three purposes:
+1. Automated releases of new Puppy versions
+2. Test releases
+3. To continuously run woof-CE with the changes in every pull request, to make sure it still works as expected
+
+The continuous builds use aggressive caching that reduces build times to several minutes. Therefore, they notify the pull request author that the changes break woof-CE, in a matter of minutes:
+
+![](https://i.imgur.com/EGwEEbk.png)
+
+In contrast, automated builds run without this caching, to ensure the entire Puppy build flow works end-to-end.
+
 ## [slacko64](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/slacko64.yml)
 
 This builds the next major version of Slacko64 that is under active development.
