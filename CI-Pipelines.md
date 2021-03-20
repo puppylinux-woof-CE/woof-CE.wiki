@@ -5,7 +5,14 @@ The woof-CE project on GitHub is configured to run automated Puppy builds, for t
 2. Test releases
 3. To continuously run woof-CE with the changes in every pull request, to make sure it still works as expected
 
-The continuous builds use aggressive caching that reduces build times to several minutes. Therefore, they notify the pull request author that the changes break woof-CE, in a matter of minutes:
+The continuous builds use aggressive caching that reduces build times to several minutes:
+* Packages downloaded by 1download are cached, and only the delta (updated or newly added packages) is downloaded
+* Packages built during 3builddistro are cached, and get rebuilt only if their build script has changed, or the packages selection has changed
+* When 3builddistro cross-compiles packages, [busybox](https://busybox.net/) and [bash](https://www.gnu.org/software/bash/) are replaced with native executables that speed up [autoconf](https://www.gnu.org/software/autoconf/)
+* The kernel-kit output is cached, and the kernel gets rebuilt only if kernel-kit has changed
+* Both kernel-kit and 3builddistro use [ccache](https://ccache.dev/), so slightly changed packages and and a bugfix version kernel upgrade are very fast to build
+
+Therefore, they notify the pull request author that the changes break woof-CE, in a matter of minutes:
 
 ![](https://i.imgur.com/EGwEEbk.png)
 
