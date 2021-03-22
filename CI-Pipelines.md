@@ -49,3 +49,11 @@ This produces a 64-bit Puppy similar to [FossaPup64 9.5](http://blog.puppylinux.
 It is built for every PR or push that changes files under woof-distro/x86_64/ubuntu/focal64, and on every Thursday.
 
 Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
+
+## [bullseye64](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/bullseye64.yml)
+
+This produces a 64-bit, relatively minimalistic Puppy with the most recent 5.10.x kernel. It is built using Debian packages and packages built from source, and zero PET packages. Therefore, some things, like the Puppy installer, are broken due to missing dependencies.
+
+It is built for every PR or push that changes files under woof-code or woof-distro/x86_64/debian/bullseye64, and on every Thursday.
+
+Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
