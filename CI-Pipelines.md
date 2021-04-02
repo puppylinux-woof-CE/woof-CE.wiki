@@ -19,7 +19,7 @@ In contrast, manually-triggered builds run without this caching, to ensure the e
 
 ## [kernel-kit](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/kernel-kit.yml)
 
-Every Monday, this pipeline builds the latest releases of the following kernel versions:
+Every Monday, this pipeline builds the latest releases of the following kernel versions using the testing branch kernel-kit:
 - 4.19.x, for x86 and x86_64
 - 5.4.x, for x86_64
 - 5.10.x, for x86_64
@@ -30,7 +30,7 @@ The output of kernel-kit is available for download, as build artifacts, and othe
 
 This builds the next major version of Slacko64 that is under active development.
 
-It is built for every PR or push that changes files under woof-code or woof-distro/x86_64/slackware64/15.0, and on every Thursday.
+It is built for every PR or push that changes files under woof-distro/x86_64/slackware64/15.0, and on every Thursday.
 
 Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
 
@@ -62,7 +62,7 @@ Build output is discarded, unless this is a [manually-triggered build](https://g
 
 This produces a 64-bit, relatively minimalistic Puppy with the most recent 5.10.x kernel. It is built using Debian packages and packages built from source, and zero PET packages. Therefore, some things, like the Puppy installer, are broken due to missing dependencies.
 
-It is built for every PR or push that changes files under woof-code or woof-distro/x86_64/debian/bullseye64, and on every Thursday.
+It is built for every PR or push that changes files under woof-distro/x86_64/debian/bullseye64, and on every Thursday.
 
 Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
 
@@ -70,6 +70,6 @@ Build output is discarded, unless this is a [manually-triggered build](https://g
 
 This produces a 32-bit, relatively minimalistic Puppy with the most recent 4.19.x kernel. It is built using Debian packages and packages built from source, and zero PET packages. Therefore, some things, like the Puppy installer, are broken due to missing dependencies.
 
-It is built for every PR or push that changes files under woof-code or woof-distro/x86_64/debian/bullseye64, and on every Thursday.
+It is built for every PR or push that changes files under woof-distro/x86_64/debian/bullseye64, and on every Thursday.
 
 Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
