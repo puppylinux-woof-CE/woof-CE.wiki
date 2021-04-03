@@ -2,8 +2,8 @@
 
 The woof-CE project on GitHub is configured to run automated Puppy builds, for three purposes:
 1. Automated releases of new Puppy versions
-2. Test releases
-3. To continuously run woof-CE with the changes in every pull request, to make sure it still works as expected
+2. Easy publishing of alpha releases, to allow quick and frequent testing
+3. To continuously run woof-CE with the changes in pull requests, to make sure it still works as expected
 
 The continuous builds use aggressive caching that reduces build times to several minutes:
 * Packages downloaded by 1download are cached, and only the delta (updated or newly added packages) is downloaded
@@ -15,7 +15,7 @@ Therefore, they notify the pull request author that the changes break woof-CE, i
 
 ![](https://i.imgur.com/EGwEEbk.png)
 
-In contrast, manually-triggered builds run without this caching, to ensure the entire Puppy build flow works end-to-end.
+In contrast, in manually-triggered builds, only downloaded files are cached (for example, cross-compilation output is not cached), to ensure the entire Puppy build flow works end-to-end.
 
 ## [kernel-kit](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/kernel-kit.yml)
 
