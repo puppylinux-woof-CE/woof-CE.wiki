@@ -28,13 +28,20 @@ The output of kernel-kit is available for download, as build artifacts, and othe
 
 To save time and space, forks of woof-CE use the build artifacts from puppylinux-woof-CE/woof-CE.
 
-## [slacko64](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/slacko64.yml)
+## [kernel-kit](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/kernel-kit.yml)
 
-This builds the next major version of Slacko64 that is under active development.
+Every Monday, this pipeline builds following kernels using the testing branch kernel-kit:
+- Latest 4.19.x, for x86 and x86_64
+- Latest 5.4.x, for x86_64
+- Latest 5.10.x, for x86_64
 
-It is built for every PR or push that changes files under woof-distro/x86_64/slackware64/15.0, and on every Thursday.
+The output of kernel-kit is available for download, as build artifacts, and other CI pipelines download it. It is accompanied by matching, up-to-date firmware.
 
-Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
+To save time and space, forks of woof-CE use the build artifacts from puppylinux-woof-CE/woof-CE.
+
+## [release](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/release.yml)
+
+This builds a Puppy and creates a GitHub draft release with the build output. This draft be published to make it generally available for download, or discarded (for example, if it's found to be broken).
 
 ## [slacko-7](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/slacko-7.yml)
 
@@ -42,7 +49,7 @@ This is a 32-bit build of Slacko 7.0 with woof-CE updates, updates from Slackwar
 
 It is built for every PR or push that changes files under woof-distro/x86/slackware/14.2, and on every Thursday.
 
-Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
+Build output is uploaded as a build artifact, and discarded at some point.
 
 ## [slacko64-7](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/slacko64-7.yml)
 
@@ -50,7 +57,7 @@ This is a 64-bit build of Slacko 7.0 with woof-CE updates, updates from Slackwar
 
 It is built for every PR or push that changes files under woof-distro/x86_64/slackware64/14.2, and on every Thursday.
 
-Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
+Build output is uploaded as a build artifact, and discarded at some point.
 
 ## [fossa64](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/fossa64.yml)
 
@@ -58,7 +65,7 @@ This produces a 64-bit Puppy similar to [FossaPup64 9.5](http://blog.puppylinux.
 
 It is built for every PR or push that changes files under woof-distro/x86_64/ubuntu/focal64, and on every Thursday.
 
-Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
+Build output is uploaded as a build artifact, and discarded at some point.
 
 ## [bullseye64](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/bullseye64.yml)
 
@@ -66,7 +73,7 @@ This produces a 64-bit, relatively minimalistic Puppy with the most recent 5.10.
 
 It is built for every PR or push that changes files under woof-distro/x86_64/debian/bullseye64, and on every Thursday.
 
-Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
+Build output is uploaded as a build artifact, and discarded at some point.
 
 ## [bullseye](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/bullseye.yml)
 
@@ -74,4 +81,4 @@ This produces a 32-bit, relatively minimalistic Puppy with the most recent 4.19.
 
 It is built for every PR or push that changes files under woof-distro/x86_64/debian/bullseye64, and on every Thursday.
 
-Build output is discarded, unless this is a [manually-triggered build](https://github.com/puppylinux-woof-CE/woof-CE/wiki/Building-a-Puppy-on-GitHub).
+Build output is uploaded as a build artifact, and discarded at some point.
