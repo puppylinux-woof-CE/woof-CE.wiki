@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/kVWWdlQ.png)
 
-2. If you need a quick test build, choose the Puppy to build:
+2. If you need a quick test build, choose the Puppy to build and click "Run workflow":
 
 ![](https://i.imgur.com/iCkeN1l.png)
 
