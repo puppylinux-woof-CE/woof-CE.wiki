@@ -2,13 +2,13 @@
 
 ![](https://i.imgur.com/kVWWdlQ.png)
 
-2. Select the Puppy to build:
+2. Select the "release" workflow:
 
 ![](https://i.imgur.com/RBb37jx.png)
 
-3. Click "Run workflow". Specify a version number, specify a release name suffix and click "Run workflow":
+3. Specify a version number, specify a release name suffix, etc' and click "Run workflow":
 
-![](https://i.imgur.com/D0yaV9U.png)
+![](https://i.imgur.com/JqAwGoM.png)
 
 The release name suffix can be empty, but otherwise must start with "-" (i.e. -alpha, -alpha1, -beta2, -rc1). 
 
