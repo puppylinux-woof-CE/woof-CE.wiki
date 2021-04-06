@@ -6,7 +6,7 @@
 
 ![](https://i.imgur.com/iCkeN1l.png)
 
-Test builds like this run all the time, so if all you want is a Puppy built from the testing branch, you can grab the build artifacts from a recently completed build (see step 6).
+Test builds like this run all the time, so if all you want is a Puppy built from the testing branch, you can grab the build artifacts from a recently completed build (see step 6) and don't have to trigger a build.
 
 Otherwise, if you want a full release, which is slower to build, select the "release" workflow:
 
