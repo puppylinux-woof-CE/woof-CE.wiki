@@ -24,6 +24,8 @@ Every Monday, this pipeline builds following kernels using the testing branch ke
 - Latest 5.4.x, for x86_64
 - Latest 5.10.x, for x86_64
 
+These kernel versions are chosen for their ["longterm" status](https://www.kernel.org/category/releases.html), which means they receive bug fixes and security fixes for years. Also, it's safe to upgrade to a later bugfix release, i.e. from 4.19.185 to 4.19.186.
+
 The output of kernel-kit is available for download, as build artifacts, and other CI pipelines download it. It is accompanied by matching, up-to-date firmware.
 
 To save time and space, forks of woof-CE use the build artifacts from puppylinux-woof-CE/woof-CE.
