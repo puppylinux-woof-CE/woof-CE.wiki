@@ -34,7 +34,7 @@ The release name suffix can be empty, but otherwise must start with "-" (i.e. -a
 
 ![](https://i.imgur.com/NWcZ95x.png)
 
-This new release is visible only to woof-CE members (it's a release draft) and you can either discard it (for example, if you tested it and found it to be buggy), or publish it so users can download it.
+This new release is release draft: it's visible only to woof-CE members (or you, if it's a fork of woof-CE). You can either discard it (for example, if you tested it and found it to be buggy), or publish it so users can see and download it.
 
 Otherwise, the build output will be available as a build artifact (a .zip archive) for a couple of days:
 
