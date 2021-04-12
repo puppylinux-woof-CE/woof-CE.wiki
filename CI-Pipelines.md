@@ -35,10 +35,8 @@ This builds a Puppy and creates a GitHub draft release with the build output. Th
 ## [build](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/build.yml)
 
 Every once in a while, this pipeline builds:
-- A 32-bit build of Slacko 7.0 with woof-CE updates, updates from Slackware and the most recent 4.19.x kernel.
-- A 64-bit build of Slacko 7.0 with woof-CE updates, updates from Slackware and the most recent 4.19.x kernel.
-- A 64-bit, relatively minimalistic Puppy with the most recent 5.10.x kernel. It is built using Debian packages and packages built from source, and zero PET packages. Therefore, some things, like the Puppy installer, are broken due to missing dependencies.
-A 32-bit, relatively minimalistic Puppy with the most recent 4.19.x kernel. It is built using Debian packages and packages built from source, and zero PET packages. Therefore, some things, like the Puppy installer, are broken due to missing dependencies.
-- A 64-bit Puppy similar to [FossaPup64 9.5](http://blog.puppylinux.com/fossapup64-release) with woof-CE updates, updates from Ubuntu and the most recent 5.4.x kernel.
+- Slacko{,64} 7.0 with woof-CE updates, updates from Slackware and the most recent 4.19.x kernel.
+- A relatively minimalistic Puppy with the most recent 5.10.x (x86_64) or 4.19.x (x86) kernel. It is built using Debian packages and packages built from source, and zero PET packages. Therefore, some things, like the Puppy installer, are broken due to missing dependencies.
+- Something similar to [FossaPup64 9.5](http://blog.puppylinux.com/fossapup64-release) with woof-CE updates, updates from Ubuntu and the most recent 5.4.x kernel.
 
 Build output is uploaded as a build artifact, and discarded at some point.
