@@ -28,20 +28,9 @@ The output of kernel-kit is available for download, as build artifacts, and othe
 
 To save time and space, forks of woof-CE use the build artifacts from puppylinux-woof-CE/woof-CE.
 
-## [kernel-kit](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/kernel-kit.yml)
-
-Every Monday, this pipeline builds following kernels using the testing branch kernel-kit:
-- Latest 4.19.x, for x86 and x86_64
-- Latest 5.4.x, for x86_64
-- Latest 5.10.x, for x86_64
-
-The output of kernel-kit is available for download, as build artifacts, and other CI pipelines download it. It is accompanied by matching, up-to-date firmware.
-
-To save time and space, forks of woof-CE use the build artifacts from puppylinux-woof-CE/woof-CE.
-
 ## [release](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/release.yml)
 
-This builds a Puppy and creates a GitHub draft release with the build output. This draft be published to make it generally available for download, or discarded (for example, if it's found to be broken).
+This builds a Puppy and creates a GitHub draft release with the build output. The draft can be published to make it generally available for download, or discarded (for example, if it's found to be broken).
 
 ## [build](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/build.yml)
 
