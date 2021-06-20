@@ -10,7 +10,7 @@ Then, specify a version number, specify a release name suffix, etc' and click "R
 
 ![](https://i.imgur.com/2lmsurq.png)
 
-Make sure you select a combination woof-CE support, otherwise it won't work. Make sure the [architecture](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro), [distro](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64) and [distro version](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64/ubuntu) are exactly how woof-CE calls them (for example, specify `x86_64`, `ubuntu` and `focal64` for a x86_64 build that uses Ubuntu 20.04 packages).
+Make sure you select a combination implemented in woof-CE, otherwise it won't work. Make sure the [architecture](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro), [distro](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64) and [distro version](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64/ubuntu) are exactly how woof-CE calls them (for example, specify `x86_64`, `ubuntu` and `focal64` for a x86_64 build that uses Ubuntu 20.04 packages).
  
 The release name suffix can be empty, but otherwise must start with "-" (i.e. -alpha, -alpha1, -beta2, -rc1). 
 
