@@ -13,6 +13,8 @@ Then, specify a version number, specify a release name suffix, etc' and click "R
 **Not all combinations will work**. Make sure you select a combination implemented in woof-CE, otherwise it won't work. Make sure the [architecture](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro), [distro](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64) and [distro version](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64/ubuntu) are exactly how woof-CE calls them (for example, specify `x86_64`, `ubuntu` and `focal64` for a x86_64 build that uses Ubuntu 20.04 packages). If you want an Ubuntu 20.04 based build for ARM and there's no `ubuntu/focal` directory under `arm/`, this means this combination is not implemented.
 
 Also, make sure the kernel you chose is available for the chosen architecture. For example, [4.19.x is available for both x86 and x86_64, but 5.10.x is available only for x86_64](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/kernel-kit.yml).
+
+Generally, the combinations built by [scheduled runs of woof-CE](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/build.yml) are the ones most likely to work.
  
 The release name suffix can be empty, but otherwise must start with "-" (i.e. -alpha, -alpha1, -beta2, -rc1). 
 
