@@ -10,7 +10,7 @@ Then, specify a version number, specify a release name suffix, etc' and click "R
 
 ![](https://i.imgur.com/2lmsurq.png)
 
-**Not all combinations will work**. Make sure you select a combination implemented in woof-CE, otherwise it won't work. Make sure the [architecture](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro), [distro](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64) and [distro version](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64/ubuntu) are exactly how woof-CE calls them (for example, specify `x86_64`, `ubuntu` and `focal64` for a x86_64 build that uses Ubuntu 20.04 packages).
+**Not all combinations will work**. Make sure you select a combination implemented in woof-CE, otherwise it won't work. Make sure the [architecture](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro), [distro](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64) and [distro version](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64/ubuntu) are exactly how woof-CE calls them (for example, specify `x86_64`, `ubuntu` and `focal64` for a x86_64 build that uses Ubuntu 20.04 packages). If you want an Ubuntu 20.04 based build for ARM and there's no `ubuntu` or `focal` directory under `arm/`, this means this combination is not implemented.
  
 The release name suffix can be empty, but otherwise must start with "-" (i.e. -alpha, -alpha1, -beta2, -rc1). 
 
