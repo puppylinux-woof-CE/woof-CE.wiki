@@ -14,6 +14,11 @@ Then, specify a version number, specify a release name suffix, etc' and click "R
 
 Also, make sure the kernel you chose is available for the chosen architecture. For example, [4.19.x is available for both x86 and x86_64, but 5.10.x is available only for x86_64](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/kernel-kit.yml).
 
+If you wish to build an updated version of a previous Puppy release using the latest woof-CE, without guarantee of 100% faithful reproduction, use these configurations:
+* `x86_64`, `slackware64`, `14.2`, `4.19` (similar to [Slacko64 7.0](http://slacko7.eezy.xyz/download.php))
+* `x86_64`, `ubuntu`, `focal64`, `5.4` (similar to [Fossapup64](http://distro.ibiblio.org/puppylinux/puppy-fossa))
+* `x86`, `slackware`, `14.2`, `4.19` (similar to [Slacko 7.0](http://slacko7.eezy.xyz/download.php))
+
 Generally, the combinations built by [scheduled runs of woof-CE](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/build.yml) are the ones most likely to work.
  
 The release name suffix can be empty, but otherwise must start with "-" (i.e. -alpha, -alpha1, -beta2, -rc1). 
