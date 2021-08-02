@@ -39,5 +39,6 @@ Every once in a while, this pipeline builds:
 - Slacko{,64} 7.0 with woof-CE updates, updates from Slackware and the most recent 4.19.x kernel.
 - A relatively minimalistic Puppy with the most recent 5.10.x kernel. It is built using Debian packages and packages built from source, and zero PET packages. Therefore, some things, like the Puppy installer, are broken due to missing dependencies.
 - Something similar to [FossaPup64 9.5](http://blog.puppylinux.com/fossapup64-release) with woof-CE updates, updates from Ubuntu and the most recent 5.4.x kernel.
+- Something similar to [BionicPup64](https://blog.puppylinux.com/bionicpup-32-bit-and-64-bit-released) with woof-CE updates, updates from Ubuntu and the most recent 4.19.x kernel.
 
 Build output is uploaded as a build artifact, and discarded at some point.
