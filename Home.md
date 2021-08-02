@@ -1,6 +1,6 @@
 Welcome to the woof-CE wiki!
 
-[[ci-pipelines|CI Pipelines]]
+[CI Pipelines](ci-pipelines)
 
 [[Building-a-Puppy-on-GitHub|Building a Puppy on GitHub]]
 
