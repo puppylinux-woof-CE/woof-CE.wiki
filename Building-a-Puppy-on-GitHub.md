@@ -28,7 +28,7 @@ The release name suffix can be empty, but otherwise must start with "-" (i.e. -a
 
 ![](https://i.imgur.com/RNUUALr.png)
 
-4. Select a job (there may be only one option):
+4. Select the build job:
 
 ![](https://i.imgur.com/jXoDpq6.png)
 
