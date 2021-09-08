@@ -18,12 +18,12 @@ When you create something, you are the one who define the rules, others have to 
 
 It's simple, non-standard stuff must not be supported, we're defining a package format here. Otherwise it only makes it a nightmare to process pet packages and bloats the scripts.
 
-md5: it means nothing inside a pet package
-it only corrupts the tar file  forcing you to do really quirky things with it. `tar` can check the integrity of tar files
+md5: It means nothing inside a pet package
+It only corrupts the tar file  forcing you to do really quirky things with it. `tar` can check the integrity of tar files,
 
 checksums are part of online package lists so you know you have the correct files..
 
-with .pet you need to do some crazy things to convert it to a normal tar file, there was a `truncate` binary that i deleted for good, You need to produce another file without the checksum at the end, and i see this in pet2tgz so you get the right extension
+with .pet you need to do some crazy things to convert it to a normal tar file, there was a `truncate` binary that I deleted for good, You need to produce another file without the checksum at the end, and I see this in pet2tgz so you get the right extension.
 
 ```shell
 #determine the compression, extend test to 'XZ'
@@ -42,8 +42,8 @@ How to fix this
 
 A new format
 
-1) a simple tar.gz or tar.xz file with .pxz or .pgz extension, so it's identified as a puppy package
-the package must be created with this code
+1) A simple tar.gz or tar.xz file with .pxz or .pgz extension, so it's identified as a puppy package.
+The package must be created with this code.
 ```shell
 (
 cd pkgdir
@@ -58,4 +58,4 @@ tar -c * | xz > ../pkgdir.pxz
 )
 ```
 
-2) checksums go to online pkg lists
+2) Checksums go to online pkg lists.
