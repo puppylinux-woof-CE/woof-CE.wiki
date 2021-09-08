@@ -10,9 +10,13 @@ Then, specify a version number, specify a release name suffix, etc' and click "R
 
 ![](https://i.imgur.com/2lmsurq.png)
 
-**Not all combinations will work**. Make sure you select a combination implemented in woof-CE, otherwise it won't work. Make sure the [architecture](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro), [distro](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64) and [distro version](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64/ubuntu) are exactly how woof-CE calls them (for example, specify `x86_64`, `ubuntu` and `focal64` for a x86_64 build that uses Ubuntu 20.04 packages). If you want an Ubuntu 20.04 based build for ARM and there's no `ubuntu/focal` directory under `arm/`, this means this combination is not implemented.
+**Not all parameter combinations will work**:
+* Make sure the [architecture](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro) is supported
+* Make sure the [distro](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64) is supported
+* Make sure [distro version](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64/ubuntu) is supported and exactly how woof-CE calls it (for example, specify `focal64` in an x86_64 build, to use Ubuntu 20.04 packages)
+* Make sure the kernel you selected is [available for the chosen architecture](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/kernel-kit.yml).
 
-Also, make sure the kernel you chose is [available for the chosen architecture](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/kernel-kit.yml).
+For example, if you want an Ubuntu 20.04 based build for ARM and there's no `ubuntu` directory under `arm/`, or no `focal` subdirectory under `arm/ubuntu`, this means this combination is not implemented and won't work (the configuration files are missing).
 
 If you wish to build an updated version of a previous Puppy release using the latest woof-CE, without guarantee of 100% faithful reproduction, use these configurations:
 * `x86_64`, `slackware64`, `14.2`, `4.19` (similar to [Slacko64 7.0](http://slacko7.eezy.xyz/download.php))
