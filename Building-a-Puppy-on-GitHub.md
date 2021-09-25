@@ -44,6 +44,16 @@ The release name suffix can be empty, but otherwise must start with "-" (i.e. -a
 
 ![](https://i.imgur.com/NWcZ95x.png)
 
-This new release is release draft: it's visible only to woof-CE members (or you, if it's a fork of woof-CE). You can either discard it (for example, if you tested it and found it to be buggy), or publish it so users can see and download it.
+7. This new release is release draft: it's visible only to woof-CE members (or you, if it's a fork of woof-CE):
 
-7. Get more healthy snacks, call your friends and throw a Puppy testing party.
+![](https://i.imgur.com/1djajsl.png)
+
+You can discard it (for example, if you tested it and found it to be buggy):
+
+![](https://i.imgur.com/dD26P3Z.png)
+
+Or, you can publish it so users can see and download it:
+
+![](https://i.imgur.com/B6VjIcj.png)
+
+8. Get more healthy snacks, call your friends and throw a Puppy testing party.
