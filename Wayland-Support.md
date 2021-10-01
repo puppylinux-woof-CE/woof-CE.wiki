@@ -12,6 +12,10 @@ The Cage+Xwayland desktop looks identical to the X.Org desktop, but there's no X
 
 ![](https://i.imgur.com/2JLKRou.png)
 
+Here it is, running nicely on an Asus C201 (old Chromebook with a 32-bit quad core ARMv7 SoC and 2 GB of RAM):
+
+![](https://i.imgur.com/Nky28E3.png)
+
 Also, there's a swayidle process that starts the screensaver after inactivity.
 
 Cage takes care of compositing: rendering is tear-free, and there's no need for a separate X11 compositor like picom.
