@@ -24,7 +24,7 @@ For basic usage like browsing, word processing and multimedia with a single moni
 
 # How to do Stuff
 
-# Opt out of Xwayland and force use of X.Org
+## Opt out of Xwayland and force use of X.Org
 
 Go to Puppy Setup -> Graphics/Screen -> Advanced.
 
@@ -34,7 +34,7 @@ This button allows you to switch from Xwayland to X.Org, or vice versa:
 
 Your choice is saved in ~/.Xwaylandrc.
 
-# Change Mouse/Touchpad Settings
+## Change Mouse/Touchpad Settings
 
 Go to Puppy Setup -> Mouse/Keyboard -> Pointer Properties:
 
