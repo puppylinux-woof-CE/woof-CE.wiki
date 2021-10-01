@@ -1,0 +1,49 @@
+# Current Status
+
+To use Xwayland:
+1. Add `cage` to `PETBUILDS`; this petbuild includes Xwayland, Cage, swayidle and the `startxwayland` script
+2. `xwin` will start Xwayland using `startxwayland` instead of starting X.Org using `xinit`, if:
+    1. The user didn't force use of X.Org (more on that later), and
+    2. There's no loaded kernel module that indicates the GPU doesn't support Wayland
+
+Cage is a Wayland compositor that runs a single, fullscreen application. `startxwayland` uses it to run a fullscreen Xwayland, then forces all Wayland-capable applications to use their X11 backend.
+
+The Cage+Xwayland desktop looks identical to the X.Org desktop, but there's no Xorg process:
+
+![](https://i.imgur.com/2JLKRou.png)
+
+Also, there's a swayidle process that starts the screensaver after inactivity.
+
+Cage takes care of compositing: rendering is tear-free, and there's no need for a separate X11 compositor like picom.
+
+This Cage+Xwayland setup is capable of running ancient X11 applications (for example, xfontsel), GTK+ 2 applications, GTK+ 3 applications, up-to-date browsers, DEs like KDE or Xfce (with compositing turned off), and even Steam.
+
+However, there are [issues](https://github.com/puppylinux-woof-CE/woof-CE/projects/1), mostly around the areas of hardware support, graphical glitches, 3D games and inconsistency with X.Org.
+
+For basic usage like browsing, word processing and multimedia with a single monitor, the Cage+Xwayland setup should work quite well.
+
+# How to do Stuff
+
+# Opt out of Xwayland and force use of X.Org
+
+Go to Puppy Setup -> Graphics/Screen -> Advanced.
+
+This button allows you to switch from Xwayland to X.Org, or vice versa:
+
+![](https://i.imgur.com/b9r25Q2.png)
+
+Your choice is saved in ~/.Xwaylandrc.
+
+# Change Mouse/Touchpad Settings
+
+Go to Puppy Setup -> Mouse/Keyboard -> Pointer Properties:
+
+![](https://i.imgur.com/gWepeKW.png)
+
+The settings are saved in ~/.Xwaylandrc. `startxwayland` reads this configuration file.
+
+# Limitations
+
+1. Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.Xwaylandrc when using Xwayland. It's a problem if the user changed anything (i.e. added a keyboard layout) but uses a single Puppy flash drive on multiple computers, some of them with GPUs that support Wayland. One has to force use of X.Org to ensure Puppy uses the same settings for all computers.
+2. The user has no way to force use of Xwayland.
+3. All Wayland-capable (for example, GTK+ 3) applications use their X11 backend. The only way to achieve a pure Wayland experience, without Xwayland, is to get rid of JWM, the root window ROX-Filer draws the pinboard on, and all GTK+ 2 based applications (ROX-Filer is one of them). When Cage runs a GTK+ 3 application (for example, Geany) instead of a fullscreen Xwayland, it works, so it should be possible to produce a "pure Wayland" Puppy in the future without much effort, but it will be very different because it won't feature Puppy's traditional JWM/ROX-Filer desktop. A wlroots-based compositor that resembles JWM and uses the same configuration file format can be a good way forward.
