@@ -1,7 +1,7 @@
 # Current Status
 
 To use Xwayland:
-1. Add `cage` to `PETBUILDS`; this petbuild includes Xwayland, Cage, swayidle and the `startxwayland` script
+1. Add `cage` to `PETBUILDS`; this petbuild includes Xwayland, a patched Cage, swayidle and the `startxwayland` script
 2. `xwin` will start Xwayland using `startxwayland` instead of starting X.Org using `xinit`, if:
     1. The user didn't force use of X.Org (more on that later), and
     2. There's no loaded kernel module that indicates the GPU doesn't support Wayland
@@ -62,6 +62,6 @@ All Wayland-capable (for example, GTK+ 3) applications running under Cage use th
 
 When Cage runs a GTK+ 3 application (for example, Geany) instead of a fullscreen Xwayland, it works, so it should be possible to produce a "pure Wayland" Puppy in the future without much effort, but it will be very different because it won't feature Puppy's traditional JWM/ROX-Filer desktop.
 
-A wlroots-based compositor that resembles JWM and uses the same configuration file format can be a good way forward, because every issue that gets fixed in the current Cage+Xwayland setup is a step towards this goal. Alternatively, it should be relatively easy to fork a compositor like [labwc](https://github.com/johanmalm/labwc), and make it draw JWM-like gradient borders.
+A wlroots-based compositor that resembles JWM and uses the same configuration file format can be a good way forward. Alternatively, it should be relatively easy to fork a compositor like [labwc](https://github.com/johanmalm/labwc), and make it draw JWM-like gradient borders. This revolutionary approach is simpler in some ways, but it leaves aside the big problems, like making Puppy's display configurations wizard work.
 
-This Wayland migration effort is a huge task, and the easiest way to start is to gradually cut Puppy's X11 dependencies: for example, by migrating away from GTK+ 2, replacing xrandr with wlr-randr, setting the wallpaper using swaybg, making Puppy easy to use without the ROX-Filer pinboard, and so on.
+This Wayland migration effort is a huge task, and the easiest way to start is to gradually cut Puppy's X11 dependencies: for example, by migrating away from GTK+ 2, adding support for wlr-randr instead of xrandr, adding support for setting the wallpaper using swaybg instead of ROX-Filer, making Puppy easy to use without the ROX-Filer pinboard, and so on. Some of these tasks require changes to Cage, like support for more Wayland protocols; once Puppy loses all of its hard dependencies on X11 through this evolutionary approach, Cage can be modified to display floating Wayland windows with borders, and everything will (hopefully) "just work".
