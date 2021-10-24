@@ -30,6 +30,16 @@ However, there are [issues](https://github.com/puppylinux-woof-CE/woof-CE/projec
 
 For basic usage like browsing, word processing and multimedia with a single monitor, the Cage+Xwayland setup should work quite well.
 
+# Cage Patches
+
+The Cage package is patched pretty heavily, to fix issues and make the Xwayland session more consistent with the X.Org session: 
+
+* Pointer constraints (pointer-constraints-unstable-v1) - https://github.com/puppylinux-woof-CE/woof-CE/pull/2592
+* Input device configuration through environment variables - https://github.com/Hjdskes/cage/pull/188
+* Fallback to a lower display mode if the preferred mode is unsupported - https://github.com/Hjdskes/cage/pull/210
+* Support for `-e right` to simulate the monitor layout under X.Org - https://github.com/Hjdskes/cage/pull/212
+* wlr-randr support https://github.com/Hjdskes/cage/pull/213
+
 # How to do Stuff
 
 ## Opt out of Xwayland and force use of X.Org
