@@ -4,7 +4,7 @@ To use Xwayland:
 1. Add `cage` to `PETBUILDS`; this petbuild includes Xwayland, a patched Cage, swayidle and the `startxwayland` script
 2. `xwin` will start Xwayland using `startxwayland` instead of starting X.Org using `xinit`, if:
     1. The user didn't force use of X.Org (more on that later), and
-    2. There's no loaded kernel module that indicates the GPU doesn't support Wayland
+    2. There's no loaded kernel module that indicates the GPU doesn't support Wayland (https://github.com/puppylinux-woof-CE/woof-CE/pull/2597 will change this)
 
 Cage is a Wayland compositor that runs a single, fullscreen application. `startxwayland` uses it to run a fullscreen Xwayland, then forces all Wayland-capable applications to use their X11 backend.
 
@@ -16,13 +16,17 @@ Here it is, running nicely on an Asus C201 (old Chromebook with a 32-bit quad co
 
 ![](https://i.imgur.com/Nky28E3.png)
 
+And here's Xfce, running under Xwayland:
+
+![](https://i.imgur.com/hVubiXz.png)
+
 Also, there's a swayidle process that starts the screensaver after inactivity.
 
 Cage takes care of compositing: rendering is tear-free, and there's no need for a separate X11 compositor like picom.
 
 This Cage+Xwayland setup is capable of running ancient X11 applications (for example, xfontsel), GTK+ 2 applications, GTK+ 3 applications, up-to-date browsers, DEs like KDE or Xfce (with compositing turned off), and even Steam.
 
-However, there are [issues](https://github.com/puppylinux-woof-CE/woof-CE/projects/1), mostly around the areas of hardware support, graphical glitches, 3D games and inconsistency with X.Org.
+However, there are [issues](https://github.com/puppylinux-woof-CE/woof-CE/projects/1), mostly around the areas of [hardware support](https://github.com/puppylinux-woof-CE/woof-CE/issues/2526), graphical glitches, [3D games](https://github.com/puppylinux-woof-CE/woof-CE/issues/2534) and [inconsistency with X.Org](https://github.com/puppylinux-woof-CE/woof-CE/issues/2594).
 
 For basic usage like browsing, word processing and multimedia with a single monitor, the Cage+Xwayland setup should work quite well.
 
@@ -37,6 +41,8 @@ This button allows you to switch from Xwayland to X.Org, or vice versa:
 ![](https://i.imgur.com/b9r25Q2.png)
 
 Your choice is saved in ~/.Xwaylandrc.
+
+Since https://github.com/puppylinux-woof-CE/woof-CE/pull/2597, the choice is no longer saved in ~/.Xwaylandrc, and Xwayland is disabled automatically if it fails to start.
 
 ## Change Mouse/Touchpad Settings
 
@@ -55,6 +61,8 @@ Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Or
 ## No "Opt-In" Button
 
 The user has no way to force use of Xwayland.
+
+https://github.com/puppylinux-woof-CE/woof-CE/pull/2597 fixes this.
 
 ## Many X11 Dependencies
 
