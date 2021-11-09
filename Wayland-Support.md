@@ -3,8 +3,8 @@
 To use Xwayland:
 1. Add `cage` to `PETBUILDS`; this petbuild includes Xwayland, a patched Cage, swayidle and the `startxwayland` script
 2. `xwin` will start Xwayland using `startxwayland` instead of starting X.Org using `xinit`, if:
-    1. The user didn't force use of X.Org (more on that later), and
-    2. There's no loaded kernel module that indicates the GPU doesn't support Wayland (https://github.com/puppylinux-woof-CE/woof-CE/pull/2597 will change this)
+    1. The user opted-in to Xwayland (more on that later), and
+    2. Xwayland didn't fail to start
 
 Cage is a Wayland compositor that runs a single, fullscreen application. `startxwayland` uses it to run a fullscreen Xwayland, then forces all Wayland-capable applications to use their X11 backend.
 
@@ -42,7 +42,7 @@ The Cage package is patched pretty heavily, to fix issues and make the Xwayland 
 
 # How to do Stuff
 
-## Opt out of Xwayland and force use of X.Org
+## Opt in to Xwayland or return to X.Org
 
 Go to Puppy Setup -> Graphics/Screen -> Advanced.
 
@@ -50,9 +50,7 @@ This button allows you to switch from Xwayland to X.Org, or vice versa:
 
 ![](https://i.imgur.com/b9r25Q2.png)
 
-Your choice is saved in ~/.Xwaylandrc.
-
-Since https://github.com/puppylinux-woof-CE/woof-CE/pull/2597, the choice is no longer saved in ~/.Xwaylandrc, and Xwayland is disabled automatically if it fails to start.
+When using Xwayland, /var/local/xwin_enable_xwayland exists. If Xwayland fails to start, xwin deletes this file (and starts X.Org next time).
 
 ## Change Mouse/Touchpad Settings
 
@@ -67,12 +65,6 @@ The settings are saved in ~/.Xwaylandrc. `startxwayland` reads this configuratio
 ## Configuration Inconsistency
 
 Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.Xwaylandrc when using Xwayland. It's a problem if the user changed anything (i.e. added a keyboard layout) but uses a single Puppy flash drive on multiple computers, some of them with GPUs that support Wayland. One has to force use of X.Org to ensure Puppy uses the same settings for all computers.
-
-## No "Opt-In" Button
-
-The user has no way to force use of Xwayland.
-
-https://github.com/puppylinux-woof-CE/woof-CE/pull/2597 fixes this.
 
 ## Many X11 Dependencies
 
