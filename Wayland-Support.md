@@ -58,13 +58,15 @@ Go to Puppy Setup -> Mouse/Keyboard -> Pointer Properties:
 
 ![](https://i.imgur.com/gWepeKW.png)
 
-The settings are saved in ~/.Xwaylandrc. `startxwayland` reads this configuration file.
+The settings are saved in ~/.Xwaylandrc. `startxwayland` reads this configuration file, and passes the settings to Cage using environment variables.
 
 # Limitations
 
 ## Configuration Inconsistency
 
-Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.Xwaylandrc when using Xwayland. It's a problem if the user changed anything (i.e. added a keyboard layout) but uses a single Puppy flash drive on multiple computers, some of them with GPUs that support Wayland. One has to force use of X.Org to ensure Puppy uses the same settings for all computers.
+Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.Xwaylandrc when using Xwayland. It's a problem if the user changed anything (i.e. added a keyboard layout) but uses a single Puppy flash drive on multiple computers, some of them with GPUs that don't support Wayland.
+
+One has to force use of X.Org to ensure Puppy uses the same settings for all computers.
 
 ## Many X11 Dependencies
 
