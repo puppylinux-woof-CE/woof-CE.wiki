@@ -8,7 +8,7 @@ To use Xwayland:
 1. Add `cage` to `PETBUILDS`; this petbuild includes Xwayland, a patched Cage, swayidle and the `startxwayland` script
 2. `xwin` will start Xwayland using `startxwayland` instead of starting X.Org using `xinit`, if:
     1. The user opted-in to Xwayland (more on that later), and
-    2. Xwayland didn't fail to start
+    2. Xwayland hasn't failed to start since then
 
 Cage is a Wayland compositor that runs a single, fullscreen application. `startxwayland` uses it to run a fullscreen Xwayland, then forces all Wayland-capable applications to use their X11 backend.
 
