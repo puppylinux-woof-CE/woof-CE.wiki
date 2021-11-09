@@ -66,6 +66,12 @@ The settings are saved in ~/.Xwaylandrc. `startxwayland` reads this configuratio
 
 # Limitations
 
+## Missing Functionality
+
+Things like `xgamma` and Redshift don't do anything, and need to be replaced with Wayland equivalents.
+
+However, Cage has limited support for the required Wayland protocols.
+
 ## Configuration Inconsistency
 
 Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.Xwaylandrc when using Xwayland. It's a problem if the user changed anything (i.e. added a keyboard layout) but uses a single Puppy flash drive on multiple computers, some of them with GPUs that don't support Wayland.
