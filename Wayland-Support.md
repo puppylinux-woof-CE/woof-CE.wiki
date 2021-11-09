@@ -1,8 +1,8 @@
-# Current Status - Revolutionary Path
+# Current Status - Revolutionary Path (labwc)
 
 See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617.
 
-# Current Status - Evolutionary Path
+# Current Status - Evolutionary Path (Cage)
 
 To use Xwayland:
 1. Add `cage` to `PETBUILDS`; this petbuild includes Xwayland, a patched Cage, swayidle and the `startxwayland` script
