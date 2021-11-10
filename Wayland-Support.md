@@ -76,6 +76,8 @@ However, Cage has limited support for the required Wayland protocols.
 
 Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.Xwaylandrc when using Xwayland. It's a problem if the user changed anything (i.e. added a keyboard layout) but uses a single Puppy flash drive on multiple computers, some of them with GPUs that don't support Wayland.
 
+https://github.com/puppylinux-woof-CE/woof-CE/pull/2630 will solve a big part of this problem.
+
 One has to force use of X.Org to ensure Puppy uses the same settings for all computers.
 
 ## Many X11 Dependencies
