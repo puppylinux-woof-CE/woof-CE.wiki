@@ -1,12 +1,20 @@
-# Current Status - Revolutionary Path (labwc)
+# Revolutionary Path (labwc)
 
-See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617.
+## Development Workflow
 
 This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing).
 
-# Current Status - Evolutionary Path (Cage)
+## Current Status
+
+See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617.
+
+# Evolutionary Path (Cage)
+
+## Development Workflow
 
 This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing). **In addition, individual, low-risk fixes are cherry-picked into the [stable branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/stable) and appear on [weekly Vanilla Dpup releases](https://github.com/vanilla-dpup/releases).**
+
+## Current Status
 
 To use Xwayland:
 1. Add `cage` to `PETBUILDS`; this petbuild includes Xwayland, a patched Cage, swayidle and the `startxwayland` script
@@ -38,7 +46,7 @@ However, there are [issues](https://github.com/puppylinux-woof-CE/woof-CE/projec
 
 **At least** for basic usage like browsing, word processing and multimedia with a single monitor and an integrated Intel GPU, the Cage+Xwayland setup should work quite well.
 
-# Cage Patches
+## Cage Patches
 
 The Cage package is patched pretty heavily, to fix issues and make the Xwayland session more consistent with the X.Org session: 
 
@@ -48,9 +56,9 @@ The Cage package is patched pretty heavily, to fix issues and make the Xwayland 
 * Support for `-e right` to simulate the monitor layout under X.Org - https://github.com/Hjdskes/cage/pull/212
 * wlr-randr support https://github.com/Hjdskes/cage/pull/213
 
-# How to do Stuff
+## How to do Stuff
 
-## Opt in to Xwayland or return to X.Org
+### Opt in to Xwayland or return to X.Org
 
 Go to Puppy Setup -> Graphics/Screen -> Advanced.
 
@@ -60,7 +68,7 @@ This button allows you to switch from Xwayland to X.Org, or vice versa:
 
 When using Xwayland, /var/local/xwin_enable_xwayland exists. If Xwayland fails to start, xwin deletes this file (and starts X.Org next time).
 
-## Change Mouse/Touchpad Settings
+### Change Mouse/Touchpad Settings
 
 Go to Puppy Setup -> Mouse/Keyboard -> Pointer Properties:
 
@@ -68,15 +76,15 @@ Go to Puppy Setup -> Mouse/Keyboard -> Pointer Properties:
 
 The settings are saved in ~/.Xwaylandrc. `startxwayland` reads this configuration file, and passes the settings to Cage using environment variables.
 
-# Limitations
+## Limitations
 
-## Missing Functionality
+### Missing Functionality
 
 Things like `xgamma` and Redshift don't do anything, and need to be replaced with Wayland equivalents.
 
 However, Cage has limited support for the required Wayland protocols.
 
-## Configuration Inconsistency
+### Configuration Inconsistency
 
 Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.Xwaylandrc when using Xwayland. It's a problem if the user changed anything (i.e. added a keyboard layout) but uses a single Puppy flash drive on multiple computers, some of them with GPUs that don't support Wayland.
 
@@ -84,7 +92,7 @@ One has to force use of X.Org to ensure Puppy uses the same settings for all com
 
 https://github.com/puppylinux-woof-CE/woof-CE/pull/2630 will solve a big part of this problem.
 
-## Many X11 Dependencies
+### Many X11 Dependencies
 
 All Wayland-capable (for example, GTK+ 3) applications running under Cage use their X11 backend. The only way to achieve a pure Wayland experience, without Xwayland, is to get rid of JWM, the root window ROX-Filer draws the pinboard on, ~/.xinitrc and all GTK+ 2 based applications (ROX-Filer is one of them).
 
