@@ -2,7 +2,11 @@
 
 See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617.
 
+This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing).
+
 # Current Status - Evolutionary Path (Cage)
+
+This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing). In addition, individual, low-risk fixes are cherry-picked into the [stable branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/stable) and appear on [weekly Vanilla Dpup releases](https://github.com/vanilla-dpup/releases).
 
 To use Xwayland:
 1. Add `cage` to `PETBUILDS`; this petbuild includes Xwayland, a patched Cage, swayidle and the `startxwayland` script
