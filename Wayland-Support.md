@@ -84,7 +84,7 @@ The settings are saved in ~/.Xwaylandrc. `startxwayland` reads this configuratio
 
 Things like `xgamma` and Redshift don't do anything, and need to be replaced with Wayland equivalents.
 
-However, Cage has limited support for the required Wayland protocols.
+However, Cage has limited support for the required Wayland protocols, so some Wayland equivalents don't work either.
 
 ### Configuration Inconsistency
 
