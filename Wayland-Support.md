@@ -1,3 +1,13 @@
+# Overview
+
+This Wayland migration effort is a huge task, and the easiest way to start is to gradually cut Puppy's X11 dependencies: for example, by migrating away from GTK+ 2 (**done**, mostly), adding support for wlr-randr instead of xrandr, adding support for setting the wallpaper using swaybg instead of ROX-Filer, making Puppy easy to use without the ROX-Filer pinboard, and so on. This is very hard to do, because 1) we need woof-CE to produce a working Puppy, at all times and 2) a complete, "proper" Puppy has a JWM/ROX-Filer desktop, making it a bad development environment.
+
+Therefore, we attack this problem from 2 angles: the *evolutionary path* and the *revolutionary path*. 
+
+The former is an attempt to enhance Cage, with things like support for more Wayland protocols; once Puppy loses all of its hard dependencies on X11, Cage can be modified to display floating Wayland windows with borders, and everything will (hopefully) "just work". Until then, all Wayland-capable (for example, GTK+ 3) applications running under Cage use their X11 backend.
+
+The latter is an attempt to reproduce something similar to the Puppy desktop using [labwc](https://github.com/johanmalm/labwc), while replacing X11 dependencies like GTK+ 2 based applications (ROX-Filer is one of them) with GTK+ 3 babsed alternatives, removing things like ~/.xinitrc and doing things in a more modular way (for example, a separate application that implements the panel). This revolutionary approach is simpler in some ways, but it leaves aside the big problems, like making Puppy's display configurations wizard work. However, this approach makes it possible to add proper Wayland support to Puppy applications like ptheme, and build a desktop environment using building blocks like swaybg and yambar.
+
 # Revolutionary Path (labwc)
 
 ## Development Workflow
@@ -93,13 +103,3 @@ Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Or
 One has to force use of X.Org to ensure Puppy uses the same settings for all computers.
 
 https://github.com/puppylinux-woof-CE/woof-CE/pull/2630 will solve a big part of this problem.
-
-### Many X11 Dependencies
-
-All Wayland-capable (for example, GTK+ 3) applications running under Cage use their X11 backend. The only way to achieve a pure Wayland experience, without Xwayland, is to get rid of JWM, the root window ROX-Filer draws the pinboard on, ~/.xinitrc and all GTK+ 2 based applications (ROX-Filer is one of them).
-
-When Cage runs a GTK+ 3 application (for example, Geany) instead of a fullscreen Xwayland, it works, so it should be possible to produce a "pure Wayland" Puppy in the future without much effort, but it will be very different because it won't feature Puppy's traditional JWM/ROX-Filer desktop.
-
-A wlroots-based compositor that resembles JWM and uses the same configuration file format can be a good way forward. Alternatively, it should be relatively easy to fork a compositor like [labwc](https://github.com/johanmalm/labwc), and make it draw JWM-like gradient borders. This revolutionary approach is simpler in some ways, but it leaves aside the big problems, like making Puppy's display configurations wizard work.
-
-This Wayland migration effort is a huge task, and the easiest way to start is to gradually cut Puppy's X11 dependencies: for example, by migrating away from GTK+ 2 (**done**, mostly), adding support for wlr-randr instead of xrandr, adding support for setting the wallpaper using swaybg instead of ROX-Filer, making Puppy easy to use without the ROX-Filer pinboard, and so on. Some of these tasks require changes to Cage, like support for more Wayland protocols; once Puppy loses all of its hard dependencies on X11 through this evolutionary approach, Cage can be modified to display floating Wayland windows with borders, and everything will (hopefully) "just work".
