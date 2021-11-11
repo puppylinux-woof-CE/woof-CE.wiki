@@ -102,4 +102,4 @@ Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Or
 
 If xorg.conf exists while the user uses Xwayland, or ~/.Xwaylandrc exists while the user uses X.Org, then the settings are kept in sync: `xkbconfigmanager` modifies both configuration files, when both exist. However, xorg.conf is created by xorgwizard, only if using X.Org, to avoid extra delay before Xwayland is started. Therefore, if the user uses Xwayland exclusively, then switches to X.Org, the settings in xorg.conf don't match those in ~/.Xwaylandrc and the user must run `xkbconfigmanager` again.
 
-In addition, the configurable mouse and touchpad settings are different between Xwayland and X.Org, so `input-wizard` applies settings only to the running X server.
+In addition, the configurable mouse and touchpad settings are different between Xwayland and X.Org, so `input-wizard` saves the settings only for the currently selected X server.
