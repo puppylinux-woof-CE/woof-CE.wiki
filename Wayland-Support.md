@@ -98,8 +98,8 @@ However, Cage has limited support for the required Wayland protocols, so some Wa
 
 ### Configuration Inconsistency
 
-Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.Xwaylandrc when using Xwayland. It's a problem if the user changed anything (i.e. added a keyboard layout) but uses a single Puppy flash drive on multiple computers, some of them with GPUs that don't support Wayland.
+Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.Xwaylandrc when using Xwayland.
 
-One has to force use of X.Org to ensure Puppy uses the same settings for all computers.
+If xorg.conf exists while the user uses Xwayland, or ~/.Xwaylandrc exists while the user uses X.Org, then the settings are kept in sync: `xkbconfigmanager` modifies both configuration files, when both exist. However, if the user uses Xwayland exclusively, then switches to X.Org, x.org is missing. Therefore, the user must run `xkbconfigmanager` again.
 
-https://github.com/puppylinux-woof-CE/woof-CE/pull/2630 will solve a big part of this problem.
+In addition, the configurable mouse and touchpad settings are different between Xwayland and X.Org, so `input-wizard` applies settings only to the running X server.
