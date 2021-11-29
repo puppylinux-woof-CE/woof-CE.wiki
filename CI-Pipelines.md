@@ -21,6 +21,7 @@ Every Monday, this pipeline builds following kernels using the testing branch ke
 - Latest 4.19.x, for x86 and x86_64
 - Latest 5.4.x, for x86 and x86_64
 - Latest 5.10.x, for x86 and x86_64
+- Latest 5.15.x, for x86 and x86_64
 
 These kernel versions are chosen for their ["longterm" status](https://www.kernel.org/category/releases.html), which means they receive bug fixes and security fixes for years. This stability guarantee allows safe upgrade to a later bugfix release, i.e. from 4.19.185 to 4.19.186.
 
@@ -35,7 +36,7 @@ This builds a Puppy and creates a GitHub draft release with the build output. Th
 ## [build](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/build.yml)
 
 Every once in a while, this pipeline builds:
-- A development build of Slacko{,64} 8.x, with the most recent 5.10.x (x86_64) or 5.4.x (x86) kernel.
+- A development build of Slacko{,64} 8.x, with the most recent 5.15.x kernel.
 - Slacko{,64} 7.0 with woof-CE updates, updates from Slackware and the most recent 4.19.x kernel.
 - A relatively minimalistic Puppy with the most recent 5.10.x kernel. It is built using Debian packages and packages built from source, and zero PET packages. Therefore, some things, like the Puppy installer, are broken due to missing dependencies.
 - Something similar to [FossaPup64 9.5](http://blog.puppylinux.com/fossapup64-release) with woof-CE updates, updates from Ubuntu and the most recent 5.4.x kernel.
