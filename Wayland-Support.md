@@ -16,7 +16,7 @@ This effort happens in the [testing branch](https://github.com/puppylinux-woof-C
 
 ## Current Status
 
-![](https://i.imgur.com/NguOu3w.png)
+![](https://i.imgur.com/MlvJnka.png)
 
 See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617.
 
