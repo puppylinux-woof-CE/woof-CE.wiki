@@ -67,7 +67,7 @@ The Cage package is patched pretty heavily, to fix issues and make the Xwayland 
 * Fallback to a lower display mode if the preferred mode is unsupported - https://github.com/Hjdskes/cage/pull/210 - **upstreamed**
 * Support for `-e right` to simulate the monitor layout under X.Org - https://github.com/Hjdskes/cage/pull/212
 * wlr-randr support - https://github.com/Hjdskes/cage/pull/213
-* wlroots 0.15.0 support - https://github.com/Hjdskes/cage/pull/217 with some changes from https://github.com/Hjdskes/cage/pull/197
+* wlroots 0.15.0 support - https://github.com/Hjdskes/cage/pull/217 with some changes from https://github.com/Hjdskes/cage/pull/197 - **upstreamed**
 
 ## How to do Stuff
 
