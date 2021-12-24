@@ -20,11 +20,13 @@ This effort happens in the [testing branch](https://github.com/puppylinux-woof-C
 
 See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617 and https://github.com/puppylinux-woof-CE/woof-CE/projects/1.
 
+**The latest features and fixes appear in [weekly Vanilla Dpup development builds](https://github.com/vanilla-dpup/unstable/releases).**
+
 # Evolutionary Path (Cage)
 
 ## Development Workflow
 
-This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing). **In addition, individual, low-risk fixes are cherry-picked into the [stable branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/stable) and appear on [weekly Vanilla Dpup releases](https://github.com/vanilla-dpup/releases).**
+This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing). **In addition, individual, low-risk fixes are cherry-picked into the [stable branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/stable) and appear on [weekly Vanilla Dpup releases](https://github.com/vanilla-dpup/releases/releases).**
 
 ## Current Status
 
