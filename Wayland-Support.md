@@ -18,7 +18,7 @@ This effort happens in the [testing branch](https://github.com/puppylinux-woof-C
 
 ![](https://i.imgur.com/MlvJnka.png)
 
-See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617.
+See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617 and https://github.com/puppylinux-woof-CE/woof-CE/projects/1.
 
 # Evolutionary Path (Cage)
 
