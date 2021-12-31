@@ -36,6 +36,7 @@ This builds a Puppy and creates a GitHub draft release with the build output. Th
 ## [build](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/build.yml)
 
 Every once in a while, this pipeline builds:
+- A development build of dpup based on Debian Sid packages, with the most recent 5.15.x kernel.
 - A development build of Slacko{,64} 8.x, with the most recent 5.15.x kernel.
 - Slacko{,64} 7.0 with woof-CE updates, updates from Slackware and the most recent 4.19.x kernel.
 - A relatively minimalistic Puppy with the most recent 5.10.x kernel. It is built using Debian packages and packages built from source, and zero PET packages. Therefore, some things, like the Puppy installer, are broken due to missing dependencies.
