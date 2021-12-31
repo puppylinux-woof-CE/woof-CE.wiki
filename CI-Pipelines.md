@@ -11,7 +11,9 @@ The continuous builds use aggressive caching that reduces build times:
 * When 3builddistro cross-compiles packages, [busybox](https://busybox.net/) and [bash](https://www.gnu.org/software/bash/) are replaced with native executables that speed up [autoconf](https://www.gnu.org/software/autoconf/)
 * 3builddistro uses [ccache](https://ccache.dev/), so slightly changed packages are very fast to build
 
-![](https://i.imgur.com/2Qt6k82.png)
+With all this caching in place, most builds (including those that involve slow ARM cross-compilation under emulation), take **5 to 15 minutes**:
+
+![](https://i.imgur.com/7aZJeWy.png)
 
 In contrast, in release builds, only downloaded files are cached (for example, cross-compilation output is not cached), to ensure the entire Puppy build flow works end-to-end.
 
