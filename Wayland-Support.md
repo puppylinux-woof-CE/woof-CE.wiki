@@ -87,7 +87,7 @@ When using Xwayland, /var/local/xwin_enable_xwayland exists. If Xwayland fails t
 
 Go to Puppy Setup -> Mouse/Keyboard -> Pointer Properties:
 
-![](https://i.imgur.com/gWepeKW.png)
+![](https://i.imgur.com/BPpppmb.png)
 
 The settings are saved in ~/.Xwaylandrc. `startxwayland` reads this configuration file, and passes the settings to Cage using environment variables.
 
