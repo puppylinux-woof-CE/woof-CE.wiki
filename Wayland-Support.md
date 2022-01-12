@@ -1,6 +1,6 @@
 # Overview
 
-This Wayland migration effort is a huge task, and the easiest way to start is to gradually cut Puppy's X11 dependencies: for example, by migrating away from GTK+ 2 (**done**, mostly), adding support for wlr-randr instead of xrandr (**done**), adding support for setting the wallpaper using JWM or swaybg instead of ROX-Filer (**done**), making Puppy easy to use without the ROX-Filer pinboard, and so on. This is very hard to do, because 1) we need woof-CE to produce a working Puppy, at all times and 2) a complete, "proper" Puppy has a JWM/ROX-Filer desktop, making it a bad development environment.
+This Wayland migration effort is a huge task, and the easiest way to start is to gradually cut Puppy's X11 dependencies: for example, by migrating away from GTK+ 2 (**done**), adding support for wlr-randr instead of xrandr (**done**), adding support for setting the wallpaper using JWM or swaybg instead of ROX-Filer (**done**), making Puppy easy to use without the ROX-Filer pinboard, and so on. This is very hard to do, because 1) we need woof-CE to produce a working Puppy, at all times and 2) a complete, "proper" Puppy has a JWM/ROX-Filer desktop, making it a bad development environment.
 
 Therefore, we attack this problem from 2 angles: the *evolutionary path* and the *revolutionary path*. 
 
