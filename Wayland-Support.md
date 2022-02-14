@@ -26,7 +26,7 @@ See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617 and https://github
 
 ## Development Workflow
 
-This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing). **In addition, individual, low-risk fixes are cherry-picked into the [stable branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/stable) and appear on [weekly Vanilla Dpup releases](https://github.com/vanilla-dpup/releases/releases).**
+This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing). **In addition, individual, low-risk fixes are cherry-picked into the [vanilladpup-9.1.x branch](https://github.com/vanilla-dpup/woof-CE/tree/vanilladpup-9.1.x) and appear on [weekly Vanilla Dpup releases](https://github.com/vanilla-dpup/releases/releases).**
 
 ## Current Status
 
