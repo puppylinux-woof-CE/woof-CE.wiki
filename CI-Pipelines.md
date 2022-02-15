@@ -29,6 +29,8 @@ These kernel versions are chosen for their ["longterm" status](https://www.kerne
 
 The output of kernel-kit is available for download, as build artifacts, and other CI pipelines download it. It is accompanied by matching, up-to-date firmware.
 
+Some kernel versions have a `-usrmerge` variant: one where /lib/modules is moved to /usr/lib/modules, /sbin is moved to /usr/sbin, and so on. They will work with a Puppy built with `USR_SYMLINKS=yes`, where /lib and /sbin are symlinks to their counterparts under /usr.
+
 To save time and space, forks of woof-CE use the build artifacts from puppylinux-woof-CE/woof-CE.
 
 ## [release](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/release.yml)
