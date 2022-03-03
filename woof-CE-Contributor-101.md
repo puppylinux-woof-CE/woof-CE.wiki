@@ -39,9 +39,9 @@ A branch is a series of commits (more on that soon), and commits are groups of c
 
 Unstaged changes won't be included in the commit.
 
-12. Your commit should now appear in your fork of woof-CE:
+12. Your commit should now appear in your fork of woof-CE (make sure you select the right branch):
 
-![](https://i.imgur.com/iStDGOu.png)
+![](https://i.imgur.com/hsYeMYm.png)
 
 13. Repeat steps 5 to 8 until all your changes are committed. Some changes are trivial and can be done in one commit (for example, a fix for a typo), but some big features require big changes, and they're easier to understand and test if they're implemented gradually, as a series of commits that represent sub-tasks and have descriptive commit messages.
 14. When you wish to submit your changes for inclusion in woof-CE ("pull" into woof-CE), click the Create Pull Request button:
