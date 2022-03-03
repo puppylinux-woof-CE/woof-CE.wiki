@@ -60,6 +60,6 @@ Other woof-CE developers will now be able to review your changes, discuss them, 
 
 If you want to do another contribution to woof-CE, repeat steps 5 to 16: create a new branch, do your changes, commit them and create another pull request. Every pull request is associated with a specific branch, allowing you to work on multiple tasks at the same time.
 
-17. If you wish to push additional commits to the branch associated with a pull request (for example, to address concerns raised by reviewers), go to `https://github.dev/dimkr/<your username>/tree/<the branch name>`:
+17. If you wish to push additional commits to the branch associated with a pull request (for example, to address concerns raised by reviewers), go to `https://github.dev/<your username>/tree/<the branch name>`:
 
 ![](https://i.imgur.com/PRheko3.png)
