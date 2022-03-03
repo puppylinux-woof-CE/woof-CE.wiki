@@ -26,7 +26,7 @@ A branch is a series of commits, and commits are groups of code changes.
 
 ![](https://i.imgur.com/Trlq7g0.png)
 
-"Staging" a file means including the changes to this file in the next commit. A commit is a unit of work, or a set of related changes.
+"Staging" changes in a file means including these changes in the next commit. A commit is a unit of work, or a set of related changes. A commit can contain changes to more than one file.
 
 9. Repeat steps 6, 7 and 8 for every file you wish to modify.
 10. Type a descriptive commit message which describes the changes:
@@ -41,7 +41,7 @@ A branch is a series of commits, and commits are groups of code changes.
 
 ![](https://i.imgur.com/iStDGOu.png)
 
-13. Repeat steps 5 to 8 until all your changes are committed. Some changes are trivial and can be done in one commit (for example, a fix for a typo), but some big features require big changes, and they're easier to understand and test if they're implemented gradually, as a series of commits, each with a descriptive message.
+13. Repeat steps 5 to 8 until all your changes are committed. Some changes are trivial and can be done in one commit (for example, a fix for a typo), but some big features require big changes, and they're easier to understand and test if they're implemented gradually, as a series of commits that represent sub-tasks and have descriptive commit messages.
 14. When you wish to submit your changes for inclusion in woof-CE ("pull" into woof-CE), click the Create Pull Request button:
 
 ![](https://i.imgur.com/6KUTxFV.png)
@@ -56,7 +56,9 @@ A branch is a series of commits, and commits are groups of code changes.
 
 Other woof-CE developers will now be able to review your changes, discuss them, or merge ("pull") them into woof-CE.
 
-If you want to do another contribution to woof-CE, repeat steps 5 to 16: create a new branch, do your changes, commit them and create another pull request. Every pull request is associated with a specific branch, allowing you to work on multiple tasks at the same time.
+If you want to do another contribution to woof-CE, repeat steps 5 to 16: create a new branch, do your changes, commit them and create another pull request.
+
+Every pull request is associated with a specific branch, allowing you to work on multiple tasks at the same time.
 
 17. If you wish to push additional commits to the branch associated with a pull request (for example, to address concerns raised by reviewers), go to `https://github.dev/<your username>/tree/<the branch name>`:
 
