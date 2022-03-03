@@ -12,7 +12,7 @@
 
 ![](https://i.imgur.com/N5nJ8Fi.png)
 
-A branch is a series of commits, and commits are groups of code changes.
+A branch is a series of commits (more on that soon), and commits are groups of code changes. Most often, a branch contains the set of changes needed to implement one feature or fix one issue.
 
 6. On the left, select a file and modify it:
 
