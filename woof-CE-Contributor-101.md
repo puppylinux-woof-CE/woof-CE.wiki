@@ -4,7 +4,7 @@
 
 ![](https://i.imgur.com/OqEXs8P.png)
 
-4. Go to `https://github.dev/<your username>/woof-CE` to open a code editor
+4. Go to `https://github.dev/<your username>/woof-CE` to open an online code editor very similar to [Visual Studio Code](https://code.visualstudio.com/)
 
 5. Create a new branch and switch to it:
 
