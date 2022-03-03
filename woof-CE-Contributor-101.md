@@ -1,0 +1,65 @@
+1. Sign up to GitHub
+2. Go to https://github.com/puppylinux-woof-CE/woof-CE
+3. Click Fork and select your user account if needed:
+
+![](https://i.imgur.com/OqEXs8P.png)
+
+4. Go to `https://github.dev/<your username>/woof-CE` to open a code editor:
+
+![](https://i.imgur.com/zBi9lFa.png)
+
+5. Create a new branch and switch to it:
+
+![](https://i.imgur.com/KGd1eYy.png)
+
+![](https://i.imgur.com/N5nJ8Fi.png)
+
+A branch is a series of commits, and commits are groups of code changes.
+
+6. On the left, select a file and modify it:
+
+![](https://i.imgur.com/zBi9lFa.png)
+
+7. Save the file:
+
+![](https://i.imgur.com/fGMWtaQ.png)
+
+8. In the Source Control pane, stage the changes:
+
+![](https://i.imgur.com/Trlq7g0.png)
+
+"Staging" a file means including the changes to this file in the next commit. A commit is a unit of work, or a set of related changes.
+
+9. Repeat steps 6, 7 and 8 for every file you wish to modify.
+10. Type a descriptive commit message which describes the changes:
+
+![](https://i.imgur.com/72o6fKt.png)
+
+11. Commit the changes:
+
+![](https://i.imgur.com/uZOKnOd.png)
+
+12. Your changes should now appear in your fork of woof-CE:
+
+![](https://i.imgur.com/iStDGOu.png)
+
+13. Repeat steps 5 to 8 until all your changes are committed. Some changes are trivial and can be done in one commit (for example, a fix for a typo), but some big features require big changes, and they're easier to understand and test if they're implemented gradually, as a series of commits, each with a descriptive message.
+14. When you wish to submit your changes for inclusion in woof-CE ("pull" into woof-CE), click the Create Pull Request button:
+
+![](https://i.imgur.com/6KUTxFV.png)
+
+15. Type a descriptive pull request title and a description of the changes or additional information for reviewers, then click Create:
+
+![](https://i.imgur.com/rPrAInA.png)
+
+16. Your pull request should now appear in https://github.com/puppylinux-woof-CE/woof-CE/pulls:
+
+![](https://i.imgur.com/0OVb1WL.png)
+
+Other woof-CE developers will now be able to review your changes, discuss them, or merge ("pull") them into woof-CE.
+
+If you want to do another contribution to woof-CE, repeat steps 5 to 16: create a new branch, do your changes, commit them and create another pull request. Every pull request is associated with a specific branch, allowing you to work on multiple tasks at the same time.
+
+17. If you wish to push additional commits to the branch associated with a pull request (for example, to address concerns raised by reviewers), go to `https://github.dev/dimkr/<your username>/tree/<the branch name>`:
+
+![](https://i.imgur.com/PRheko3.png)
