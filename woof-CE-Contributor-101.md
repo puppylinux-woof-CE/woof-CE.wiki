@@ -66,3 +66,5 @@ Every pull request is associated with a specific branch, allowing you to work on
 17. If you wish to push additional commits to the branch associated with a pull request (for example, to address concerns raised by reviewers), go to `https://github.dev/<your username>/tree/<the branch name>`:
 
 ![](https://i.imgur.com/PRheko3.png)
+
+The pull request associated with this branch always reflects the current state of the branch, and doesn't need to be closed and re-opened to include the new commits.
