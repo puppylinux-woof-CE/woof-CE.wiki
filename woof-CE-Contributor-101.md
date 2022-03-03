@@ -29,7 +29,7 @@ A branch is a series of commits (more on that soon), and commits are groups of c
 "Staging" changes in a file means including these changes in the next commit. A commit is a unit of work, or a set of related changes. A commit can contain changes to more than one file.
 
 9. Repeat steps 6, 7 and 8 for every file you wish to modify.
-10. Type a descriptive commit message which describes the changes:
+10. Type a short, clear and helpful commit message which describes the changes:
 
 ![](https://i.imgur.com/72o6fKt.png)
 
