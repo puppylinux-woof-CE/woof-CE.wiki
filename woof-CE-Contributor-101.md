@@ -14,6 +14,8 @@
 
 A branch is a series of commits (more on that soon), and commits are groups of code changes. Most often, a branch contains the set of changes needed to implement one feature or fix one issue.
 
+"Switching" to a branch means that committed changes will be added to this branch, and not another.
+
 6. On the left, select a file and modify it:
 
 ![](https://i.imgur.com/zBi9lFa.png)
