@@ -37,7 +37,9 @@ A branch is a series of commits (more on that soon), and commits are groups of c
 
 ![](https://i.imgur.com/uZOKnOd.png)
 
-12. Your changes should now appear in your fork of woof-CE:
+Unstaged changes won't be included in the commit.
+
+12. Your commit should now appear in your fork of woof-CE:
 
 ![](https://i.imgur.com/iStDGOu.png)
 
