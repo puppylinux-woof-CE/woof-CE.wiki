@@ -4,9 +4,7 @@
 
 ![](https://i.imgur.com/OqEXs8P.png)
 
-4. Go to `https://github.dev/<your username>/woof-CE` to open a code editor:
-
-![](https://i.imgur.com/zBi9lFa.png)
+4. Go to `https://github.dev/<your username>/woof-CE` to open a code editor
 
 5. Create a new branch and switch to it:
 
