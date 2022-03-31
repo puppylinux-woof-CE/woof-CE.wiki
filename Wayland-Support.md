@@ -71,6 +71,8 @@ The Cage package is patched pretty heavily, to fix issues and make the Xwayland 
 * wlr-randr support - https://github.com/Hjdskes/cage/pull/213
 * wlroots 0.15.0 support - https://github.com/Hjdskes/cage/pull/217 with some changes from https://github.com/Hjdskes/cage/pull/197 - **upstreamed**
 
+**Work is underway to replace Cage with a compositor based on [dwl](https://github.com/djpohly/dwl) and patches**, with support for more protocols (specifically, the layer shell protocol), in a smaller codebase.
+
 ## How to do Stuff
 
 ### Opt in to Xwayland or return to X.Org
