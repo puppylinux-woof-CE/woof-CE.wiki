@@ -4,7 +4,7 @@
 
 ![](https://i.imgur.com/OqEXs8P.png)
 
-"Forking" a GitHub repository means copying it to an identical repo under your account. When you fork woof-CE, you create your personal copy of woof-CE.
+"Forking" a GitHub repository means copying it to an identical repo under your GitHub account. When you fork woof-CE, you create your own personal copy of woof-CE.
 
 4. Go to `https://github.dev/<your username>/woof-CE` to open an online code editor very similar to [Visual Studio Code](https://code.visualstudio.com/)
 
@@ -14,7 +14,7 @@
 
 ![](https://i.imgur.com/N5nJ8Fi.png)
 
-A branch is a series of commits (more on that soon), and commits are groups of code changes. Most often, a branch contains the set of changes needed to implement one feature or fix one issue.
+A branch is a series of commits, and commits are groups of code changes. Most often, a branch contains the set of changes needed to implement one feature or fix one issue.
 
 "Switching" to a branch means that committed changes will be added to this branch, and not another.
 
