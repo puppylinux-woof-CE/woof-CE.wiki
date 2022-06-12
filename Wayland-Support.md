@@ -74,7 +74,7 @@ Go to Puppy Setup -> Mouse/Keyboard -> Pointer Properties:
 
 ![](https://i.imgur.com/BPpppmb.png)
 
-The settings are saved in ~/.Xwaylandrc. `startxwayland` reads this configuration file, and passes the settings to dwl using environment variables.
+The settings are saved in ~/.dwlrc. `startdwl` reads this configuration file, and passes the settings to dwl using environment variables.
 
 ## Limitations
 
@@ -86,8 +86,8 @@ However, dwl has limited support for the required Wayland protocols, so some Way
 
 ### Configuration Inconsistency
 
-Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.Xwaylandrc when using Xwayland.
+Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.dwlrc when using Xwayland.
 
-If xorg.conf exists while the user uses Xwayland, or ~/.Xwaylandrc exists while the user uses X.Org, then the settings are kept in sync: `xkbconfigmanager` modifies both configuration files, when both exist. However, xorg.conf is created by xorgwizard, only if using X.Org, to avoid extra delay before Xwayland is started. Therefore, if the user uses Xwayland exclusively, then switches to X.Org, the settings in xorg.conf don't match those in ~/.Xwaylandrc and the user must run `xkbconfigmanager` again.
+If xorg.conf exists while the user uses Xwayland, or ~/.dwlrc exists while the user uses X.Org, then the settings are kept in sync: `xkbconfigmanager` modifies both configuration files, when both exist. However, xorg.conf is created by xorgwizard, only if using X.Org, to avoid extra delay before Xwayland is started. Therefore, if the user uses Xwayland exclusively, then switches to X.Org, the settings in xorg.conf don't match those in ~/.dwlrc and the user must run `xkbconfigmanager` again.
 
 In addition, the configurable mouse and touchpad settings are different between Xwayland and X.Org, so `input-wizard` saves the settings only for the currently selected X server.
