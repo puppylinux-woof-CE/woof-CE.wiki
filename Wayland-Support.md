@@ -30,13 +30,9 @@ This effort happens in the [testing branch](https://github.com/puppylinux-woof-C
 
 ## Current Status
 
-To use Xwayland:
-1. Add `dwl-kiosk` to `PETBUILDS`; this petbuild includes a patched dwl and the `startxwayland` script
-2. `xwin` will start Xwayland using `startxwayland` instead of starting X.Org using `xinit`, if:
-    1. The user opted-in to Xwayland (more on that later), and
-    2. Xwayland hasn't failed to start since then
+To use Xwayland, add `dwl-kiosk` to `PETBUILDS`; this petbuild includes a patched dwl and the `startdwl` script.
 
-dwl-kiosk is a Wayland compositor that runs a single, fullscreen application. `startxwayland` uses it to run a fullscreen Xwayland, then forces all Wayland-capable applications to use their X11 backend. Applications that insist on using Wayland (like mpv) float above the X desktop, and can be interacted with.
+dwl-kiosk is a Wayland compositor that runs a single, fullscreen application. `startdwl` uses it to run a fullscreen Xwayland, then ~/.dwlinitrc forces all Wayland-capable applications to use their X11 backend. Applications that insist on using Wayland (like mpv) float above the X desktop, and can be interacted with.
 
 The Xwayland desktop looks identical to the X.Org desktop, but there's no Xorg process:
 
@@ -68,15 +64,9 @@ See https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-code/rootfs-
 
 ## How to do Stuff
 
-### Opt in to Xwayland or return to X.Org
+### Activate "Pure Wayland" Mode
 
-Go to Puppy Setup -> Graphics/Screen -> Advanced.
-
-This button allows you to switch from Xwayland to X.Org, or vice versa:
-
-![](https://i.imgur.com/b9r25Q2.png)
-
-When using Xwayland, /var/local/xwin_enable_xwayland exists. If Xwayland fails to start, xwin deletes this file (and starts X.Org next time).
+Set `GDK_BACKEND=wayland` in ~/.dwlrc. This will make all Wayland-capable applications (pretty much everything except ancient applications that use GTK+ 2) use their Wayland backend, and they will float above the JWM desktop.
 
 ### Change Mouse/Touchpad Settings
 
