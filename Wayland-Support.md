@@ -66,6 +66,9 @@ See https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-code/rootfs-
 
 Set `GDK_BACKEND=wayland` in ~/.dwlrc. This will make all Wayland-capable applications (pretty much everything except ancient applications that use GTK+ 2) use their Wayland backend, and they will float above the JWM desktop.
 
+**[#3155](https://github.com/puppylinux-woof-CE/woof-CE/pull/3155) make the "kiosk mode" optional and disables JWM.**
+**[#3156](https://github.com/puppylinux-woof-CE/woof-CE/pull/3156) adds support for yambar themes and makes it more like the top JWM tray.**
+
 ### Change Mouse/Touchpad Settings
 
 Go to Puppy Setup -> Mouse/Keyboard -> Pointer Properties:
@@ -89,3 +92,5 @@ Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Or
 If xorg.conf exists while the user uses Xwayland, or ~/.dwlrc exists while the user uses X.Org, then the settings are kept in sync: `xkbconfigmanager` modifies both configuration files, when both exist. However, xorg.conf is created by xorgwizard, only if using X.Org, to avoid extra delay before Xwayland is started. Therefore, if the user uses Xwayland exclusively, then switches to X.Org, the settings in xorg.conf don't match those in ~/.dwlrc and the user must run `xkbconfigmanager` again.
 
 In addition, the configurable mouse and touchpad settings are different between Xwayland and X.Org, so `input-wizard` saves the settings only for the currently selected X server.
+
+**[#3130](https://github.com/puppylinux-woof-CE/woof-CE/pull/3130) will solve this inconsistency.**
