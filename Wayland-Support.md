@@ -14,6 +14,8 @@ The latter is an attempt to reproduce something similar to the Puppy desktop usi
 
 This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing).
 
+The debian/sid64 build configuration uses labwc.
+
 ## Current Status
 
 ![](https://i.imgur.com/MlvJnka.png)
