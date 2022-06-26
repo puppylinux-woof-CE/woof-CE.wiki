@@ -26,6 +26,8 @@ See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617 and https://github
 
 This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing).
 
+The ubuntu/jammy64 and debian/bookworm64 build configurations include dwl, in Xwayland mode and "pure" mode, respectively.
+
 ## Current Status
 
 To use Xwayland, add `dwl-kiosk` to `PETBUILDS`; this petbuild includes a patched dwl and the `startdwl` script.
@@ -64,18 +66,9 @@ See https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-code/rootfs-
 
 ### Activate "Pure Wayland" Mode
 
-Set `GDK_BACKEND=wayland` in ~/.dwlrc. This will make all Wayland-capable applications (pretty much everything except ancient applications that use GTK+ 2) use their Wayland backend, and they will float above the JWM desktop.
+By default, `startdwl` runs dwl in "kisok" mode, starts a fullscreen Xwayland window and, JWM inside this window and forces all applications to talk to the X server. The result is a traditional Puppy desktop, although it sits on top of a Wayland compositor.
 
-**[#3155](https://github.com/puppylinux-woof-CE/woof-CE/pull/3155) make the "kiosk mode" optional and disables JWM.**
-**[#3156](https://github.com/puppylinux-woof-CE/woof-CE/pull/3156) adds support for yambar themes and makes it more like the top JWM tray.**
-
-### Change Mouse/Touchpad Settings
-
-Go to Puppy Setup -> Mouse/Keyboard -> Pointer Properties:
-
-![](https://i.imgur.com/BPpppmb.png)
-
-The settings are saved in ~/.dwlrc. `startdwl` reads this configuration file, and passes the settings to dwl using environment variables.
+To switch to "pure Wayland" mode, set `GDK_BACKEND=wayland` in ~/.dwlrc. This will start swaybg, start yambar and make all Wayland-capable applications (pretty much everything except ancient applications that use GTK+ 2) use their Wayland backend.
 
 ## Limitations
 
@@ -84,13 +77,3 @@ The settings are saved in ~/.dwlrc. `startdwl` reads this configuration file, an
 Things like `xgamma` and Redshift don't do anything, and need to be replaced with Wayland equivalents.
 
 However, dwl has limited support for the required Wayland protocols, so some Wayland equivalents don't work either.
-
-### Configuration Inconsistency
-
-Display, keyboard, etc' settings are saved in /etc/X11/xorg.conf when using X.Org, and in ~/.dwlrc when using Xwayland.
-
-If xorg.conf exists while the user uses Xwayland, or ~/.dwlrc exists while the user uses X.Org, then the settings are kept in sync: `xkbconfigmanager` modifies both configuration files, when both exist. However, xorg.conf is created by xorgwizard, only if using X.Org, to avoid extra delay before Xwayland is started. Therefore, if the user uses Xwayland exclusively, then switches to X.Org, the settings in xorg.conf don't match those in ~/.dwlrc and the user must run `xkbconfigmanager` again.
-
-In addition, the configurable mouse and touchpad settings are different between Xwayland and X.Org, so `input-wizard` saves the settings only for the currently selected X server.
-
-**[#3130](https://github.com/puppylinux-woof-CE/woof-CE/pull/3130) will solve this inconsistency.**
