@@ -68,7 +68,7 @@ See https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-code/rootfs-
 
 ### Activate "Pure Wayland" Mode
 
-By default, `startdwl` runs dwl in "kisok" mode, starts a fullscreen Xwayland window and, JWM inside this window and forces all applications to talk to the X server. The result is a traditional Puppy desktop, although it sits on top of a Wayland compositor.
+By default, `startdwl` runs dwl in "kisok" mode, starts a fullscreen Xwayland window and JWM inside this window, then forces all applications to talk to the X server. The result is a traditional Puppy desktop, although it sits on top of a Wayland compositor.
 
 To switch to "pure Wayland" mode, set `GDK_BACKEND=wayland` in ~/.dwlrc. This will start swaybg, start yambar and make all Wayland-capable applications (pretty much everything except ancient applications that use GTK+ 2) use their Wayland backend.
 
