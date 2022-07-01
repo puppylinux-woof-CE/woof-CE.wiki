@@ -56,7 +56,7 @@ This Xwayland setup is capable of running ancient X11 applications (for example,
 
 However, there are [issues](https://github.com/puppylinux-woof-CE/woof-CE/projects/1), mostly around the areas of [hardware support](https://github.com/puppylinux-woof-CE/woof-CE/issues/2526), graphical glitches, [3D games](https://github.com/puppylinux-woof-CE/woof-CE/issues/2534), [CPU-intensive applications](https://github.com/puppylinux-woof-CE/woof-CE/issues/2593) and [inconsistency with X.Org](https://github.com/puppylinux-woof-CE/woof-CE/issues/2594).
 
-**At least** for basic usage like browsing, word processing and multimedia with a single monitor and an integrated Intel GPU, the Xwayland setup should work quite well. The use of Xwayland under-the-hood should be transparent for most users, and if Xwayland fails to start, the fallback to X.Org happens automaticaly within seconds, and Xwayland is skipped next time X is started. 
+**At least** for basic usage like browsing, word processing and multimedia with a single monitor and an integrated Intel GPU, the Xwayland setup should work quite well. The use of Xwayland under-the-hood should be transparent for most users. 
 
 ## dwl Patches
 
