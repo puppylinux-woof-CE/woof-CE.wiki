@@ -28,13 +28,13 @@ See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617 and https://github
 
 This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing).
 
-The ubuntu/jammy64 and debian/bookworm64 build configurations include dwl, in Xwayland mode and "pure" mode, respectively.
+The ubuntu/jammy64 and debian/bookworm64 build configurations include dwl. The former uses it in Xwayland mode and the latter supports both Xwayland mode and "pure" mode.
 
 ## Current Status
 
-To use Xwayland, add `dwl-kiosk` to `PETBUILDS`; this petbuild includes a patched dwl and the `startdwl` script.
+To run JWM under Xwayland, add `dwl-kiosk` to `PETBUILDS`; this petbuild includes a patched dwl and the `startdwl` script.
 
-dwl-kiosk is a Wayland compositor that runs a single, fullscreen application. `startdwl` uses it to run a fullscreen Xwayland, then ~/.dwlinitrc forces all Wayland-capable applications to use their X11 backend. Applications that insist on using Wayland (like mpv) float above the X desktop, and can be interacted with.
+`dwl-kiosk -k` is a Wayland compositor that runs a single, fullscreen application. `startdwl` uses it to run a fullscreen Xwayland, then ~/.dwlinitrc forces all Wayland-capable applications to use their X11 backend. Applications that insist on using Wayland (like mpv) float above the X desktop, and can be interacted with: it's the compositor and not JWM that manages them.
 
 The Xwayland desktop looks identical to the X.Org desktop, but there's no Xorg process:
 
@@ -54,7 +54,7 @@ Also, there's a swayidle process that starts the screensaver after inactivity.
 
 This Xwayland setup is capable of running ancient X11 applications (for example, xfontsel), GTK+ 2 applications, GTK+ 3 applications, up-to-date browsers, DEs like KDE or Xfce (with compositing turned off), and even Steam.
 
-However, there are [issues](https://github.com/puppylinux-woof-CE/woof-CE/projects/1), mostly around the areas of [hardware support](https://github.com/puppylinux-woof-CE/woof-CE/issues/2526), graphical glitches, [3D games](https://github.com/puppylinux-woof-CE/woof-CE/issues/2534), [CPU-intensive applications](https://github.com/puppylinux-woof-CE/woof-CE/issues/2593) and [inconsistency with X.Org](https://github.com/puppylinux-woof-CE/woof-CE/issues/2594).
+However, there are [issues](https://github.com/puppylinux-woof-CE/woof-CE/projects/1), mostly around the areas of [hardware support](https://github.com/puppylinux-woof-CE/woof-CE/issues/2526), graphical glitches, [3D games](https://github.com/puppylinux-woof-CE/woof-CE/issues/2534), [CPU-intensive applications](https://github.com/puppylinux-woof-CE/woof-CE/issues/2593) and [inconsistency with X.Org](https://github.com/puppylinux-woof-CE/woof-CE/issues/2594). In addition, this is an "unnatural" way to run the X server: for the compositor, Xwayland is one large window, maximized across all monitors, and they may have different scaling factors or different refresh rates.
 
 **At least** for basic usage like browsing, word processing and multimedia with a single monitor and an integrated Intel GPU, the Xwayland setup should work quite well. The use of Xwayland under-the-hood should be transparent for most users. 
 
