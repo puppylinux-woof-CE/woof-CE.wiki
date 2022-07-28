@@ -56,7 +56,7 @@ This Xwayland setup is capable of running ancient X11 applications (for example,
 
 However, there are [issues](https://github.com/puppylinux-woof-CE/woof-CE/projects/1), mostly around the areas of [hardware support](https://github.com/puppylinux-woof-CE/woof-CE/issues/2526), graphical glitches, [3D games](https://github.com/puppylinux-woof-CE/woof-CE/issues/2534), [CPU-intensive applications](https://github.com/puppylinux-woof-CE/woof-CE/issues/2593) and [inconsistency with X.Org](https://github.com/puppylinux-woof-CE/woof-CE/issues/2594). In addition, this is an "unnatural" way to run the X server: for the compositor, Xwayland is one large window, maximized across all monitors, and they may have different scaling factors or different refresh rates.
 
-**At least** for basic usage like browsing, word processing and multimedia with a single monitor and an integrated Intel GPU, the Xwayland setup should work quite well. The use of Xwayland under-the-hood should be transparent for most users. 
+**At least** for basic usage like browsing, word processing and multimedia with a single monitor and an integrated Intel GPU, the Xwayland setup should work quite well. The use of Xwayland under-the-hood should be transparent for most users.
 
 ## dwl Patches
 
@@ -68,9 +68,9 @@ See https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-code/rootfs-
 
 ### Activate "Pure Wayland" Mode
 
-By default, `startdwl` runs dwl in "kisok" mode, starts a fullscreen Xwayland window and JWM inside this window, then forces all applications to talk to the X server. The result is a traditional Puppy desktop, although it sits on top of a Wayland compositor.
+By default, `startdwl` runs dwl in "kisok" mode, starts a fullscreen Xwayland window and runs JWM inside this window, then forces all applications to talk to the X server. The result is a traditional Puppy desktop, although it sits on top of a Wayland compositor. It also supports native Wayland applications, including SDL games, and they float above the Xwayland window. This setup brings some advantages of using Wayland (like CPU-accelerated compositing) to Puppy's traditional desktop, but it's not the "best of both worlds", because it has limitations and consumes slightly more RAM compared to X.Org.
 
-To switch to "pure Wayland" mode, set `GDK_BACKEND=wayland` in ~/.dwlrc. This will start swaybg, start yambar and make all Wayland-capable applications (pretty much everything except ancient applications that use GTK+ 2) use their Wayland backend.
+To switch to "pure Wayland" mode, set `GDK_BACKEND=wayland` in ~/.dwlrc. This will start swaybg, start yambar and make all Wayland-capable applications (pretty much everything except ancient applications that use GTK+ 2) use their Wayland backend. This mode is lighter than X.Org and Xwayland is started on-demand, if a legacy application needs this compatibility layer. However, dwl is a tiling compositor (equivalent to dwm) and it's very different from JWM.
 
 ## Limitations
 
