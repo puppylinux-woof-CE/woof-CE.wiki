@@ -28,7 +28,12 @@ See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617 and https://github
 
 This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing).
 
-The ubuntu/jammy64 and debian/bookworm64 build configurations include dwl. The former uses it in Xwayland mode and the latter supports both Xwayland mode and "pure" mode.
+It has three goals:
+1) Prevent Puppy from disappearing once X.Org is abandoned, by allowing the same JWM and ROX-Filer based desktop environment to run on top of a modern base (Xwayland, etc')
+2) Reduce Puppy's hard dependency on legacy stuff like GTK+ 2 (which doesn't support Wayland), to make it more future-proof, faster (more GPU acceleration, less Xwayland overhead) and lighter (more use of shared memory, no use of Xwayland by default)
+3) Provide a "pure Wayland Puppy" [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product) free from GTK+ 2, X.Org, aufs and other sources of technical debt
+
+The debian/bookworm64 build configurations includes dwl, in two flavors. The first (the default one) runs dwl in "Xwayland mode" and looks like a traditional Puppy, while the second flavor runs dwl in "pure Wayland" and provides a minimalistic Wayland desktop with tiled windows.
 
 ## Current Status
 
