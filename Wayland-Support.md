@@ -29,9 +29,9 @@ See https://github.com/puppylinux-woof-CE/woof-CE/issues/2617 and https://github
 This effort happens in the [testing branch](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing).
 
 It has three goals:
-1) Prevent Puppy from disappearing once X.Org is abandoned, by allowing the same JWM and ROX-Filer based desktop environment to run on top of a modern base (Xwayland, etc')
-2) Reduce Puppy's hard dependency on legacy stuff like GTK+ 2 (which doesn't support Wayland), to make it more future-proof, faster (more GPU acceleration, less Xwayland overhead) and lighter (more use of shared memory and unification of the window manager and the compositor into one component)
-3) Provide a "pure Wayland Puppy" [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product) free from GTK+ 2, X.Org, aufs and other sources of technical debt, which supports legacy applications via Xwayland **and doesn't use Xwayland at all by default**
+1) Prevent Puppy from disappearing once X.Org is abandoned, by allowing the same JWM and ROX-Filer based desktop environment to run on top of a modern base (Xwayland, etc') - **traditional Puppy, but without X.Org** and with _some_ advantages of switching to Wayland
+2) Reduce Puppy's hard dependency on legacy stuff like GTK+ 2 (which doesn't support Wayland) and rxvt-unicode, to make it more future-proof, faster (more GPU acceleration, less Xwayland overhead) and lighter (more use of shared memory and unification of the window manager and the compositor into one component)
+3) Provide a "pure Wayland Puppy" [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product) free from GTK+ 2, X.Org, aufs and other sources of technical debt, which takes full advantage of the Wayland ecosystem, supports legacy applications via Xwayland **and doesn't use Xwayland at all by default**
 
 The debian/bookworm64 build configurations includes dwl, in two flavors. The first (the default one) runs dwl in "Xwayland mode" and looks like a traditional Puppy, while the second flavor runs dwl in "pure Wayland mode" and provides a minimalistic Wayland desktop with tiled windows.
 
