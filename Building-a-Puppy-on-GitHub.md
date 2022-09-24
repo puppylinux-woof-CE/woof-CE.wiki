@@ -40,7 +40,7 @@ The release name suffix can be empty, but otherwise must start with "-" (i.e. -a
 
 ![](https://i.imgur.com/4VxZ09s.png)
 
-6. If the build has passed, go back to https://github.com/puppylinux-woof-CE/woof-CE (or your fork) and your shiny new Puppy should be available under Releases:
+6. If the build has passed, go back to https://github.com/puppylinux-woof-CE/woof-CE (or your fork) and your shiny new Puppy should be available under Releases. If you still don't see the build, try clicking on Releases. That'd take you to Releases page. The build must be visible now:
 
 ![](https://i.imgur.com/NWcZ95x.png)
 
