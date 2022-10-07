@@ -19,10 +19,10 @@ Then, specify a version number, specify a release name suffix, etc' and click "R
 For example, if you want an Ubuntu 20.04 based build for ARM and there's no `ubuntu` directory under `arm/`, or no `focal` subdirectory under `arm/ubuntu`, this means this combination is not implemented and won't work (the configuration files are missing).
 
 If you wish to build an updated version of a previous Puppy release using the latest woof-CE, without guarantee of 100% faithful reproduction, use these configurations:
-* `x86_64`, `slackware64`, `14.2`, `4.19` (similar to [Slacko64 7.0](http://slacko7.eezy.xyz/download.php))
-* `x86_64`, `ubuntu`, `focal64`, `5.4` (similar to [Fossapup64 9.5](http://distro.ibiblio.org/puppylinux/puppy-fossa))
-* `x86`, `slackware`, `14.2`, `4.19` (similar to [Slacko 7.0](http://slacko7.eezy.xyz/download.php))
-* `x86_64`, `ubuntu`, `bionic64`, `4.19` (similar to [BionicPup64 8.0](https://blog.puppylinux.com/bionicpup-32-bit-and-64-bit-released))
+* `x86_64`, `slackware64`, `14.2`, `4.19.x` (similar to [Slacko64 7.0](http://slacko7.eezy.xyz/download.php))
+* `x86_64`, `ubuntu`, `focal64`, `5.4.x` (similar to [Fossapup64 9.5](http://distro.ibiblio.org/puppylinux/puppy-fossa))
+* `x86`, `slackware`, `14.2`, `4.19.x` (similar to [Slacko 7.0](http://slacko7.eezy.xyz/download.php))
+* `x86_64`, `ubuntu`, `bionic64`, `4.19.x` (similar to [BionicPup64 8.0](https://blog.puppylinux.com/bionicpup-32-bit-and-64-bit-released))
 
 Generally, the combinations built by [scheduled runs of woof-CE](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/build.yml) are the ones most likely to work.
  
