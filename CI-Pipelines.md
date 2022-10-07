@@ -35,6 +35,21 @@ Some kernel versions have a `-usrmerge` variant: one where /lib/modules is moved
 
 To save time and space, forks of woof-CE use the build artifacts from puppylinux-woof-CE/woof-CE.
 
+## [dpup-kernel](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/dpup-kernel.yml)
+
+This rebuilds the Debian kernel with minimal [Puppy customization](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/kernel-kit/debian-diffconfigs) on top, in order to achieve a low-maintenance, reliable stream of Debian-compatible and up-to-date kernels.
+
+These kernels include all stability and security fixes that go into the Debian kernel, and most kernel-dependent things that work in Debian (for example, [Landlock](https://landlock.io/) requires `CONFIG_SECURITY_LANDLOCK=y`) will also work in a Puppy that uses one of these.
+
+However, this also means that these slightly more battle-tested and conservative kernels lag behind those in [kernel.org](https://kernel.org/): the 5.10.x kernel in Debian 11 is updated to the latest 5.10.x bugfix release only once in a while and goes through more QA before it's updated.
+
+Twice a month, this pipeline builds following kernels using the Debian kernel source, Debian kernel configuration (with few changes) and kernel-kit from the testing branch:
+- Debian 11 (Bullseye) kernel, for x86 and x86_64
+- Debian 12 (Bookworm) kernel, for x86 and x86_64
+- Debian Unstable (Sid) kernel, for x86_64
+
+These kernels have only one variant, `-usrmerge-overlay`: they don't support aufs and will only work in any Puppy **(not just Debian-based ones)** where `USR_SYMLINKS=yes`.
+
 ## [release](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/release.yml)
 
 This builds a Puppy and creates a GitHub draft release with the build output. The draft can be published to make it generally available for download, or discarded (for example, if it's found to be broken).
