@@ -44,9 +44,9 @@ These kernels include all stability and security fixes that go into the Debian k
 However, this also means that these slightly more battle-tested and conservative kernels lag behind those in [kernel.org](https://kernel.org/): the 5.10.x kernel in Debian 11 is updated to the latest 5.10.x bugfix release only once in a while and goes through more QA before it's updated.
 
 Twice a month, this pipeline builds following kernels using the Debian kernel source, Debian kernel configuration (with few changes) and kernel-kit from the testing branch:
-- Debian 11 (Bullseye) kernel, for x86 and x86_64
-- Debian 12 (Bookworm) kernel, for x86 and x86_64
-- Debian Unstable (Sid) kernel, for x86_64
+- `debian-bullseye`: the Debian 11 (Bullseye) kernel, for x86 and x86_64
+- `debian-bookworm`: the Debian 12 (Bookworm) kernel, for x86 and x86_64
+- `debian-sid`: the Debian Unstable (Sid) kernel, for x86_64
 
 These kernels have only one variant, `-usrmerge-overlay`: they don't support aufs and will only work in any Puppy **(not just Debian-based ones)** where `USR_SYMLINKS=yes`.
 
