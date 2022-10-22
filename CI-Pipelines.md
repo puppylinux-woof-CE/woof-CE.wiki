@@ -53,15 +53,3 @@ These kernels have only one variant, `-usrmerge-overlay`: they don't support auf
 ## [release](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/release.yml)
 
 This builds a Puppy and creates a GitHub draft release with the build output. The draft can be published to make it generally available for download, or discarded (for example, if it's found to be broken).
-
-## [build](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/build.yml)
-
-Every once in a while, this pipeline builds:
-- Something similar to [Vanilla Dpup 10.x](https://vanilla-dpup.github.io/) development builds.
-- A development build of Slacko{,64} 8.x, with the most recent 5.15.x kernel.
-- Slacko{,64} 7.0 with woof-CE updates, updates from Slackware and the most recent 4.19.x kernel.
-- Something similar to [Vanilla Dpup 9.x](https://vanilla-dpup.github.io/), but using the testing branch.
-- Something similar to [FossaPup64 9.5](http://blog.puppylinux.com/fossapup64-release) with woof-CE updates, updates from Ubuntu and the most recent 5.4.x kernel.
-- Something similar to [BionicPup64](https://blog.puppylinux.com/bionicpup-32-bit-and-64-bit-released) with woof-CE updates, updates from Ubuntu and the most recent 4.19.x kernel.
-
-Build output is uploaded as a build artifact, and discarded at some point.
