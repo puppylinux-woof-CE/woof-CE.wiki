@@ -55,9 +55,7 @@ This new release is release draft: it's visible only to woof-CE members (or you,
 
 You can discard it (for example, if you tested it and found it to be buggy):
 
-![](https://i.imgur.com/dps://i.imgur.com/dD26P3Z.png)
-
-Or, you can publish it D26P3Z.png)
+![](https://i.imgur.com/dD26P3Z.png)
 
 Or, you can publish it so users can see and download it:
 
