@@ -1,3 +1,5 @@
+(It's recommend to have some basic understanding of woof-CE before you attempt this: see [README.md](https://github.com/puppylinux-woof-CE/woof-CE/blob/testing/README.md).)
+
 1. Go to the Actions tab of your fork of https://github.com/puppylinux-woof-CE/woof-CE:
 
 ![](https://i.imgur.com/kVWWdlQ.png)
@@ -13,7 +15,7 @@ Then, specify a version number, specify a release name suffix, etc' and click "R
 **Not all parameter combinations will work**:
 * Make sure the [architecture](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro) is supported
 * Make sure the [distro](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64) is supported
-* Make sure [distro version](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64/ubuntu) is supported and exactly how woof-CE calls it (for example, specify `focal64` in an x86_64 build, to use Ubuntu 20.04 packages)
+* Make sure [distro version](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64/ubuntu) is supported and exactly how woof-CE calls it (for example, specify `focal64` **and not `22.04`** in an x86_64 build, to use Ubuntu 20.04 packages)
 * Make sure the kernel you selected is [available for the chosen architecture](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/kernel-kit.yml).
 
 For example, if you want an Ubuntu 20.04 based build for ARM and there's no `ubuntu` directory under `arm/`, or no `focal` subdirectory under `arm/ubuntu`, this means this combination is not implemented and won't work (the configuration files are missing).
