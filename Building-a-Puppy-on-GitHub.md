@@ -28,6 +28,8 @@ Generally, the combinations built by [scheduled runs of woof-CE](https://github.
  
 The release name suffix can be empty, but otherwise must start with "-" (i.e. -alpha, -alpha1, -beta2, -rc1). 
 
+**If you don't intend to publish a release that can be later downloaded by other users, leave "Upload release draft" unchecked.** Otherwise, you are wasting storage space: if you abuse [GitHub Actions resource limits](https://docs.github.com/en/actions/learn-github-actions/usage-limits-billing-and-administration), build will start to fail and can cost you money. 
+
 3. Wait for the build to start (refresh the page if needed), then click it:
 
 ![](https://i.imgur.com/RNUUALr.png)
@@ -56,6 +58,8 @@ This new release is release draft: it's visible only to woof-CE members (or you,
 You can discard it (for example, if you tested it and found it to be buggy):
 
 ![](https://i.imgur.com/dD26P3Z.png)
+
+**Make sure you delete all unwanted draft releases, to free storage space for other builds.**
 
 Or, you can publish it so users can see and download it:
 
