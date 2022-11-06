@@ -15,7 +15,16 @@ Then, specify a version number, specify a release name suffix, etc' and click "R
 **Not all parameter combinations will work**:
 * Make sure the [architecture](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro) is supported
 * Make sure the [distro](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64) is supported
-* Make sure [distro version](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64/ubuntu) is supported and exactly how woof-CE calls it (for example, specify `focal64` **and not `22.04`** in an x86_64 build, to use Ubuntu 20.04 packages)
+* Make sure [distro version](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro/x86_64/ubuntu) is supported and exactly how woof-CE calls it.
+
+To check if the **architecture**, **distro** and **distro version** is supported, follow these steps-
+* Go to [this](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro) webpage (The link takes you to `woof-distro` directory of **woof-CE**. Please check [README.md](https://github.com/puppylinux-woof-CE/woof-CE#directory-structure) to understand what `woof-distro` does).
+* The webpage opened will contain all **architectures** supported. You can fill either of these in `Architecture` parameter while running the github action.
+* Click the desired architecture in the webpage. This will open up another webpage, which contains all the supported **distros** for that specific architecture. You can fill either of these in `Compatible distro` parameter while running the github action.
+* Click the desired distro in the webpage. This will open up another webpage, which contains all the supported **distro versions** for that specific distro for that specific architecture. You can fill either of these in `Compatible distro version` parameter while running the github action.
+
+For example, specify `focal64` **and not `20.04`** in an x86_64 build, to use build puppy based on Ubuntu 20.04 packages.
+
 * Make sure the kernel you selected is [available for the chosen architecture](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/kernel-kit.yml).
 
 For example, if you want an Ubuntu 20.04 based build for ARM and there's no `ubuntu` directory under `arm/`, or no `focal` subdirectory under `arm/ubuntu`, this means this combination is not implemented and won't work (the configuration files are missing).
