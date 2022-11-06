@@ -58,9 +58,9 @@ The release name suffix can be empty, but otherwise must start with "-" (i.e. -a
 ![artifacts](https://user-images.githubusercontent.com/1471149/198894671-2fe590c1-b333-4908-9378-18058ec4983f.png)
 ![artifacts2](https://user-images.githubusercontent.com/1471149/198894673-f82f017b-470d-467e-ac04-e076ddb9e9c5.png)
 
-In addition, if you checked the "Upload release draft" checkbox, it should be available under the Releases page (**Releases** shown here should be clicked to see your release draft):
+In addition, if you checked the "Upload release draft" checkbox, it should be available under the Releases page. (Click **Releases** as shown here to visit your woof-CE fork's Release page, or directly visit `https:/https://github.com/your-github-username/woof-CE/releases`.
 
-![](https://i.imgur.com/NWcZ95x.png)
+![](https://i.ibb.co/YhT5pCy/screenshot-github-woof-ce-releases-page.png)
 
 This new release is release draft: it's visible only to woof-CE members (or you, if it's a fork of woof-CE):
 
