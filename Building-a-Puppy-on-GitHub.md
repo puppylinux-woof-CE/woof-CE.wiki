@@ -6,11 +6,11 @@
 
 2. Select the "release" workflow:
 
-![](https://i.imgur.com/GeUR3cY.png)
+![](https://i.ibb.co/wsnsfR1/screenshot-2022-11-20-1366x768-001.png)
 
 Then, specify a version number, specify a release name suffix, etc' and click "Run workflow":
 
-![](https://i.imgur.com/2lmsurq.png)
+![](https://i.ibb.co/h1ckKrn/screenshot-2022-11-20-1366x768-002.png)
 
 **Not all parameter combinations will work**:
 * Make sure the [architecture](https://github.com/puppylinux-woof-CE/woof-CE/tree/testing/woof-distro) is supported
