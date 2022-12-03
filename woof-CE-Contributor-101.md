@@ -10,9 +10,7 @@
 
 5. Create a new branch and switch to it:
 
-![](https://i.imgur.com/KGd1eYy.png)
-
-![](https://i.imgur.com/N5nJ8Fi.png)
+![](https://i.ibb.co/qMLhGZd/screenshot-2022-12-03-1366x768.png)
 
 A branch is a series of commits, and commits are groups of code changes. Most often, a branch contains the set of changes needed to implement one feature or fix one issue.
 
