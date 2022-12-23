@@ -39,7 +39,7 @@ Generally, the combinations built by [scheduled runs of woof-CE](https://github.
  
 The release name suffix can be empty, but otherwise must start with "-" (i.e. -alpha, -alpha1, -beta2, -rc1). 
 
-**If you don't intend to publish a release that can be later downloaded by other users, leave "Upload release draft" unchecked.** Otherwise, you are wasting storage space: if you abuse [GitHub Actions resource limits](https://docs.github.com/en/actions/learn-github-actions/usage-limits-billing-and-administration), build will start to fail and can cost you money. 
+**If you don't intend to publish a release that can be later downloaded by other users, leave "Upload release draft" unchecked. But in case you're planning to download the build for testing/usage, you must select "Upload Release draft" option** (read [#3760](https://github.com/puppylinux-woof-CE/woof-CE/issues/3760) for reason). Otherwise if you don't want to download the build and still select "Upload Release draft" option, you are wasting storage space: if you abuse [GitHub Actions resource limits](https://docs.github.com/en/actions/learn-github-actions/usage-limits-billing-and-administration), build will start to fail and can cost you money. In case you're builds start to fail for such a reason, you can try deleting few of your draft releases.
 
 3. Wait for the build to start (refresh the page if needed), then click it:
 
