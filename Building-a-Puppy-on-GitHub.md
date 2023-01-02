@@ -34,6 +34,8 @@ If you wish to build an updated version of a previous Puppy release using the la
 * `x86`, `void`, `voidpup32`, `5.10.x` (similar to [VoidPup32 22.02](https://forum.puppylinux.com/viewtopic.php?t=5270))
 * `x86_64`, `slackware64`, `s15pup64`, `5.15.x` (similar to [S15Pup64 22.12](https://forum.puppylinux.com/viewtopic.php?t=7464))
 * `x86`, `slackware`, `s15pup32`, `5.10.x` (similar to [S15Pup32 22.12](https://forum.puppylinux.com/viewtopic.php?t=7464))
+* `x86_64`, `debian`, `bullseye64`, `debian-bullseye` (similar to [Vanilla Dpup 9.3.x](https://forum.puppylinux.com/viewtopic.php?t=7656))
+* `x86_64`, `debian`, `bookworm64`, `debian-bookworm` (similar to [Vanilla Dpup 10.0.x development builds](https://forum.puppylinux.com/viewtopic.php?t=7502))
 * `x86_64`, `ubuntu`, `focal64`, `5.4.x` (similar to [Fossapup64 9.5](http://distro.ibiblio.org/puppylinux/puppy-fossa))
 * `x86_64`, `ubuntu`, `bionic64`, `4.19.x` (similar to [BionicPup64 8.0](https://blog.puppylinux.com/bionicpup-32-bit-and-64-bit-released))
 * `x86_64`, `slackware64`, `14.2`, `4.19.x` (similar to [Slacko64 7.0](http://slacko7.eezy.xyz/download.php))
