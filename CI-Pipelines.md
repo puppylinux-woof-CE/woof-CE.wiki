@@ -19,13 +19,9 @@ In contrast, in release builds, only downloaded files are cached (for example, c
 
 ## [kernel-kit](https://github.com/puppylinux-woof-CE/woof-CE/actions/workflows/kernel-kit.yml)
 
-This pipeline builds following kernels using the testing branch kernel-kit:
-- Latest 4.19.x, for x86 and x86_64
-- Latest 5.4.x, for x86 and x86_64
-- Latest 5.10.x, for x86 and x86_64
-- Latest 5.15.x, for x86 and x86_64
+This pipeline builds kernels using the testing branch kernel-kit.
 
-These kernel versions are chosen for their ["longterm" status](https://www.kernel.org/category/releases.html), which means they receive bug fixes and security fixes for years. This stability guarantee allows safe upgrade to a later bugfix release, i.e. from 4.19.185 to 4.19.186.
+The kernel versions are chosen for their ["longterm" status](https://www.kernel.org/category/releases.html), which means they receive bug fixes and security fixes for years. This stability guarantee allows safe upgrade to a later bugfix release, i.e. from 4.19.185 to 4.19.186.
 
 The output of kernel-kit is available for download, as build artifacts, and other CI pipelines download it. It is accompanied by matching, up-to-date firmware.
 
@@ -41,10 +37,7 @@ These kernels include all stability and security fixes that go into the Debian k
 
 However, this also means that these slightly more battle-tested and conservative kernels lag behind those in [kernel.org](https://kernel.org/): the 5.10.x kernel in Debian 11 is updated to the latest 5.10.x bugfix release only once in a while and goes through more QA before it's updated.
 
-Twice a month, this pipeline builds following kernels using the Debian kernel source, Debian kernel configuration (with few changes) and kernel-kit from the testing branch:
-- `debian-bullseye`: the Debian 11 (Bullseye) kernel, for x86 and x86_64
-- `debian-bookworm`: the Debian 12 (Bookworm) kernel, for x86 and x86_64
-- `debian-sid`: the Debian Unstable (Sid) kernel, for x86_64
+Twice a month, this pipeline builds kernels using the latest Debian kernel source, Debian kernel configuration (with few changes) and kernel-kit from the testing branch.
 
 These kernels have only one variant, `-usrmerge`: they don't support aufs and will only work in any Puppy **(not just Debian-based ones)** where `USR_SYMLINKS=yes`.
 
