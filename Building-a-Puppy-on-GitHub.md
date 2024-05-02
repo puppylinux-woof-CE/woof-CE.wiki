@@ -30,8 +30,8 @@ For example, specify `focal64` **and not `20.04`** in an x86_64 build, to use bu
 For example, if you want an Ubuntu 20.04 based build for ARM and there's no `ubuntu` directory under `arm/`, or no `focal` subdirectory under `arm/ubuntu`, this means this combination is not implemented and won't work (the configuration files are missing).
 
 If you wish to build an updated version of a previous Puppy release using the latest woof-CE, without guarantee of 100% faithful reproduction, use these configurations:
-* `x86_64`, `void`, `voidpup64`, `5.15.x` (similar to [VoidPup64 22.02](https://forum.puppylinux.com/viewtopic.php?t=5270))
-* `x86`, `void`, `voidpup32`, `5.10.x` (similar to [VoidPup32 22.02](https://forum.puppylinux.com/viewtopic.php?t=5270))
+* `x86_64`, `void`, `voidpup64`, `6.6.x` (similar to [VoidPup64 22.02](https://forum.puppylinux.com/viewtopic.php?t=5270))
+* `x86`, `void`, `voidpup32`, `6.1.x` (similar to [VoidPup32 22.02](https://forum.puppylinux.com/viewtopic.php?t=5270))
 * `x86_64`, `slackware64`, `s15pup64`, `5.15.x` (similar to [S15Pup64 22.12](https://forum.puppylinux.com/viewtopic.php?t=7464))
 * `x86`, `slackware`, `s15pup32`, `5.10.x` (similar to [S15Pup32 22.12](https://forum.puppylinux.com/viewtopic.php?t=7464))
 * `x86_64`, `debian`, `bullseye64`, `debian-bullseye` (similar to [Vanilla Dpup 9.3.x](https://forum.puppylinux.com/viewtopic.php?t=7656))
