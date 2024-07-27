@@ -47,17 +47,17 @@ Generally, the combinations built by [scheduled runs of woof-CE](https://github.
  
 The release name suffix can be empty, but otherwise must start with "-" (i.e. -alpha, -alpha1, -beta2, -rc1). 
 
-**If you don't intend to publish a publicly-available release that can be later downloaded by others including people without a GitHub account, leave "Upload release draft" unchecked. But in case you're planning to publish the build output in a release, select "Upload Release draft" option** (read [#3760](https://github.com/puppylinux-woof-CE/woof-CE/issues/3760) for reason). If you don't want to keep the build and still select "Upload Release draft" option, you are wasting storage space: if you abuse [GitHub Actions resource limits](https://docs.github.com/en/actions/learn-github-actions/usage-limits-billing-and-administration), build will start to fail and can cost you money. In case you're builds start to fail for such a reason, you can try deleting few of your draft releases. Release draft upload is disabled for puppylinux-woof-CE/woof-CE, so available storage space can be used for shared resources like kernels: publish releases only in forks of woof-CE, under your personal account.
+**If you don't intend to publish a publicly-available release that can be later downloaded by others including people without a GitHub account, leave "Upload release draft" unchecked. But in case you're planning to publish the build output in a release, select "Upload Release draft" option** (read [#3760](https://github.com/puppylinux-woof-CE/woof-CE/issues/3760) for reason). If you don't want to keep the build and still select "Upload Release draft" option, you are wasting storage space: if you abuse [GitHub Actions resource limits](https://docs.github.com/en/actions/learn-github-actions/usage-limits-billing-and-administration), build will start to fail and can cost you money. In case your builds start to fail for such a reason, you can try deleting a few of your draft releases. Release draft upload is disabled for puppylinux-woof-CE/woof-CE, so available storage space can be used for shared resources like kernels: publish releases only in forks of woof-CE, under your personal account.
 
 3. Wait for the build to start (refresh the page if needed), then click it:
 
 ![](https://i.imgur.com/RNUUALr.png)
 
-4. Select the build job:
+4. Select the build job (only needed if you want to monitor the build logs - logs can be downloaded after the job has completed):
 
 ![](https://i.imgur.com/jXoDpq6.png)
 
-5. Get a healthy snack and monitor the logs:
+5. Get a healthy snack and monitor the logs (can take some time before the logs appear):
 
 ![](https://i.imgur.com/4VxZ09s.png)
 
